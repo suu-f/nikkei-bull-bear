@@ -1,88 +1,82 @@
 {
-  "updatedAt": "2026-11-20T16:01:45.207Z",
-  "asOfDate": "2026-11-19",
-  "price": 59444.21,
-  "sma25": 61981.83,
-  "sma75": 64810.34,
-  "deviationPct": -4.09,
-  "rsi14": 32.2,
-  "vol25AnnualizedPct": 33.7,
+  "updatedAt": "2026-11-23T19:09:51.902Z",
+  "asOfDate": "2026-11-20",
+  "price": 56436.65,
+  "sma25": 61662.26,
+  "sma75": 64737.93,
+  "deviationPct": -8.47,
+  "rsi14": 29,
+  "vol25AnnualizedPct": 34,
   "trend": "down",
-  "overheat": "neutral",
+  "overheat": "oversold",
   "highVol": true,
   "crossSignal": null,
   "nextTrigger": null,
   "macro": {
     "usdjpy": {
-      "value": 158.718,
-      "changePct": -0.42
+      "value": 159.075,
+      "changePct": -0.4
     },
     "sp500": {
-      "value": 7078.47,
-      "changePct": -1.36
+      "value": 7247.72,
+      "changePct": 4.88
     },
     "vix": {
-      "value": 30.5,
-      "changePct": 7.24
+      "value": 27.35,
+      "changePct": -23.79
     }
   },
   "macroAssessment": {
-    "bias": "supportive_bear",
+    "bias": "mixed",
     "vixStatus": "risk_off"
   },
   "macroNote": "VIX(米国の恐怖指数)が高水準で、市場全体がリスクオフ気味です。値動きが荒くなりやすい点に注意してください。",
   "conviction": {
     "level": 1,
     "levelLabel": "弱い",
-    "successRatePct": 36.7,
-    "avgForwardReturnPct": 1.2,
-    "sampleSize": 316,
+    "successRatePct": 26,
+    "avgForwardReturnPct": 0.89,
+    "sampleSize": 73,
     "horizonDays": 10,
     "lowSample": false,
     "noEdge": true
   },
   "news": [
     {
-      "title": "日経平均終値3007円安 AI巡り混乱",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5hTTRHWnBwSVNKUkt3WkxTS1NlWmVkYUdtZGxKcmRhSFRPTmY4S0JxeFdDZ0ZNcHpveE8yMmJSdmhhTUxwWkJiSTNvTDlBZnJw?oc=5",
+      "title": "日経平均は6万円を大きく割り込んだが悲観するのはまだ早い、株価の「底入れサイン」が点灯する条件とは（東洋経済オンライン）",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzdWhNM2xiVUpBam5SbktuRWpsZFdRZFdTWFZ2dTc5ZnBrUHN4Q1JIakxEblh3alZSV2JlaXAtQUplRUY4WEhTT09oTV9yc2hGYnBZai0wYkJyYlBjVS1YMVVjNGExYmNNcU1MSkNQWHJibGtUQXdLNVRCT1NPeW8?oc=5",
       "source": "Yahoo!ニュース",
-      "publishedAt": "Fri, 20 Nov 2026 06:48:16 GMT"
+      "publishedAt": "Sun, 22 Nov 2026 22:30:41 GMT"
     },
     {
-      "title": "日経平均 一時2800円以上値下がり",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iNXAzb19vTF9raGpIMWJfV0did1dwOVc4SVk2VHRudVhhV19oQkNQVnJnUF9ubmFSZFJxZFB1SUtBSWppZ2lXMjVjMG95dUNl?oc=5",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "Fri, 20 Nov 2026 01:12:04 GMT"
-    },
-    {
-      "title": "日経平均株価 午後にかけて下げ幅拡大 3000円以上下落 AI大手「アンソロピック」新規上場も AI・半導体関連などで売り注文",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zZG9XOTZINHFqdnR0MVE0NGtOMzFHMzMtbWVRWjJwZDYyVE1PNFdUVTdscE50MXZhMUNfY3NuWklxMkE3LVBZaEZEemx5eEZVX05MdWw0Zw?oc=5",
-      "source": "TBS NEWS DIG",
-      "publishedAt": "Fri, 20 Nov 2026 05:07:22 GMT"
-    },
-    {
-      "title": "日経平均7カ月ぶり安値、AI一極集中の大幅修正と明暗",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80MFpuQTQ4ZFhhN1ZLSU14d1I1dnhiVUFYQ0owcFVRVEtYZjN1NEMyUFF4dnRqSFMwSHdURkpTX2RYMTBVV3NzdEpLUW1WQ18td2tuRUlVemIyUQ?oc=5",
+      "title": "【クイズ】東証プライム・スタンダード・グロース・日経平均、割安な出遅れ市場はどれ？",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3dldyUWV2cGJ4TkJzMjdBV09waG8yT0tHYkZLeWpmMnQtYlJuLU9nMmRnRnNpa2dVbUVkN0dpdXJSWUtmbV9ieHp1YmRpWDl2OTBSM0h5WnBaQQ?oc=5",
       "source": "トウシル",
-      "publishedAt": "Fri, 20 Nov 2026 08:00:00 GMT"
+      "publishedAt": "Sat, 21 Nov 2026 23:00:00 GMT"
     },
     {
-      "title": "日経平均株価、一時2800円超下げ 取引時間中で7カ月ぶり安値",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XMWNxMzQzVmpZVVBmdnlQUmlPVFU2Ul96RDR1enBsT2h2bndyMGM5Zko3b3pIeEtlUWtpQktvNjZ6eTlMNkZjeWdub1VnRW1ZZGItVXNQd2hKc1U1cGx1cXk3N21rRWdwMGZBeA?oc=5",
-      "source": "日本経済新聞",
-      "publishedAt": "Fri, 20 Nov 2026 00:27:35 GMT"
+      "title": "伊藤智洋が読むマーケット・シナリオ【週間展望】 11月23日版",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wejFUTkl6UnBGdU9RZFZPRmdVRXktTXNnWnBLNDJ1V0NuZlRWZmRlSjRMS2pEdkRta3YzOFZtXzdyamg5TlM1NmhCR0pjdkpEQ2FEejF0TmMyeFB2OUJoVA?oc=5",
+      "source": "株探",
+      "publishedAt": "Mon, 23 Nov 2026 01:34:17 GMT"
+    },
+    {
+      "title": "日本株はなぜ「AI失望売り」で全面安になったのか？浮かび上がった「次の主役企業」（ダイヤモンド・オンライン）",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2WkE0c0FTX2luNktlNGs0bjFzcG1vZGQ0UVdDOF9OeEhpNUVZamxyM3VUR1ZBbWkzakxsY0s3TS1LcTRPRlZEME51NkxNelFGazFrRF9rU0dpZktnQ0xxanZQd19Qc3NnOEEyMFlLNTJjMTdzYkFZY0RCeDMxU0E?oc=5",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "Sun, 22 Nov 2026 20:00:33 GMT"
+    },
+    {
+      "title": "米国の個人消費支出に注目 FRB利上げは？ 先週は大幅に下落した日経平均株価",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Yd01TcXQ2X3NYd2xOOHlXRmdkVE9ob0k5T0FDeUR0c3o0MDNZYUdqajh0dEw3NVhiOWNIS0JDc2NsQ1AzZnQxMHpoajhtNWk3QmlEZTdYNlVLTUp5ZWMtTEZSajlkNl9wemZUaU9MNlU3dw?oc=5",
+      "source": "テレ朝NEWS",
+      "publishedAt": "Mon, 23 Nov 2026 00:14:49 GMT"
     }
   ],
-  "signal": "bear",
-  "headline": "ベア型優勢",
-  "rationale": "日経平均は下降トレンド(終値<25日線<75日線)で、RSIも売られすぎではありません。",
+  "signal": "bear_caution",
+  "headline": "ベア型優勢だが過熱感あり",
+  "rationale": "下降トレンドですがRSIが30以下で売られすぎ気味です。反発リスクに注意してください。",
   "history": [
-    {
-      "date": "2026-05-13",
-      "close": 63272.11,
-      "sma25": 58778.1,
-      "sma75": 56068.68
-    },
     {
       "date": "2026-05-14",
       "close": 62654.05,
@@ -856,6 +850,12 @@
       "close": 59444.21,
       "sma25": 61981.83,
       "sma75": 64810.34
+    },
+    {
+      "date": "2026-11-20",
+      "close": 56436.65,
+      "sma25": 61662.26,
+      "sma75": 64737.93
     }
   ]
 }

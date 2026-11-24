@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-23T19:09:51.902Z",
+  "updatedAt": "2026-11-24T18:48:41.626Z",
   "asOfDate": "2026-11-20",
   "price": 56436.65,
   "sma25": 61662.26,
@@ -14,16 +14,16 @@
   "nextTrigger": null,
   "macro": {
     "usdjpy": {
-      "value": 159.075,
-      "changePct": -0.4
+      "value": 159.286,
+      "changePct": 0.22
     },
     "sp500": {
-      "value": 7247.72,
-      "changePct": 4.88
+      "value": 7200.09,
+      "changePct": -0.51
     },
     "vix": {
-      "value": 27.35,
-      "changePct": -23.79
+      "value": 26.23,
+      "changePct": -1.47
     }
   },
   "macroAssessment": {
@@ -43,34 +43,34 @@
   },
   "news": [
     {
-      "title": "日経平均は6万円を大きく割り込んだが悲観するのはまだ早い、株価の「底入れサイン」が点灯する条件とは（東洋経済オンライン）",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzdWhNM2xiVUpBam5SbktuRWpsZFdRZFdTWFZ2dTc5ZnBrUHN4Q1JIakxEblh3alZSV2JlaXAtQUplRUY4WEhTT09oTV9yc2hGYnBZai0wYkJyYlBjVS1YMVVjNGExYmNNcU1MSkNQWHJibGtUQXdLNVRCT1NPeW8?oc=5",
+      "title": "日経平均 一時2800円超値上がり",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjV2ZIMzA2UVlZWU5nc0tsYlgzMGZmdHJKRU5XbG9MUFRiMXpZUGR2MjZZcDFLWGMyRV9IeTZzdDJsU2lYbVRkMmdQYTM1bWQ3?oc=5",
       "source": "Yahoo!ニュース",
-      "publishedAt": "Sun, 22 Nov 2026 22:30:41 GMT"
+      "publishedAt": "Tue, 24 Nov 2026 01:15:25 GMT"
     },
     {
-      "title": "【クイズ】東証プライム・スタンダード・グロース・日経平均、割安な出遅れ市場はどれ？",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3dldyUWV2cGJ4TkJzMjdBV09waG8yT0tHYkZLeWpmMnQtYlJuLU9nMmRnRnNpa2dVbUVkN0dpdXJSWUtmbV9ieHp1YmRpWDl2OTBSM0h5WnBaQQ?oc=5",
+      "title": "「AI相場の復活」ならず…日経平均4,706円安、「弱気相場」の行方は？",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2SkxOTzRzVTFCdXhlbnNMX2o4UnRMaHpKZ2NabzFsSTVyOGZ0RnVUbGNiV3Nxdng4R3ExQ09QODZvWTY5R2JESkpqUS05QjFNRGZmQXI3TzBzUQ?oc=5",
       "source": "トウシル",
-      "publishedAt": "Sat, 21 Nov 2026 23:00:00 GMT"
+      "publishedAt": "Tue, 24 Nov 2026 03:30:00 GMT"
     },
     {
-      "title": "伊藤智洋が読むマーケット・シナリオ【週間展望】 11月23日版",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wejFUTkl6UnBGdU9RZFZPRmdVRXktTXNnWnBLNDJ1V0NuZlRWZmRlSjRMS2pEdkRta3YzOFZtXzdyamg5TlM1NmhCR0pjdkpEQ2FEejF0TmMyeFB2OUJoVA?oc=5",
+      "title": "日経平均、「高市ライン」で踏みとどまるか 次は米景気後退トレード警戒",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ucVJUSlg2Z2w2SW5jeFY1a0hLTVpoVEFqZ1Z2c2lFVm1WcTQtV2xVS3U5Sm90V0lscDlOZ3hSUlN3UFJoSmZISGdvRlNSaHd4ZnhIcGdQbC1qM1FkWHA0MjdYcjN0Yy0zQkRXYQ?oc=5",
+      "source": "日本経済新聞",
+      "publishedAt": "Tue, 24 Nov 2026 05:17:15 GMT"
+    },
+    {
+      "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (11月24日記）",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YUjN5MnI2b2gwamlkZWtSMl9KZ3QxdS1JVENDTkQwUUJ0TDRmRE1jeEhTQmZBT1BzZXdfek9ReEtBNkJ5Tk1pOU5aaVBKUGJGaW9ncUlNZTliTGVIZEVUdw?oc=5",
       "source": "株探",
-      "publishedAt": "Mon, 23 Nov 2026 01:34:17 GMT"
+      "publishedAt": "Mon, 23 Nov 2026 23:18:34 GMT"
     },
     {
-      "title": "日本株はなぜ「AI失望売り」で全面安になったのか？浮かび上がった「次の主役企業」（ダイヤモンド・オンライン）",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2WkE0c0FTX2luNktlNGs0bjFzcG1vZGQ0UVdDOF9OeEhpNUVZamxyM3VUR1ZBbWkzakxsY0s3TS1LcTRPRlZEME51NkxNelFGazFrRF9rU0dpZktnQ0xxanZQd19Qc3NnOEEyMFlLNTJjMTdzYkFZY0RCeDMxU0E?oc=5",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "Sun, 22 Nov 2026 20:00:33 GMT"
-    },
-    {
-      "title": "米国の個人消費支出に注目 FRB利上げは？ 先週は大幅に下落した日経平均株価",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Yd01TcXQ2X3NYd2xOOHlXRmdkVE9ob0k5T0FDeUR0c3o0MDNZYUdqajh0dEw3NVhiOWNIS0JDc2NsQ1AzZnQxMHpoajhtNWk3QmlEZTdYNlVLTUp5ZWMtTEZSajlkNl9wemZUaU9MNlU3dw?oc=5",
-      "source": "テレ朝NEWS",
-      "publishedAt": "Mon, 23 Nov 2026 00:14:49 GMT"
+      "title": "円高ユーロ安が減益要因に？日経平均・読売333・TOPIXの比較から読み解く",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zbVUySHo3WGo3c0F2XzFkdEh3WkVZWE53eUQ4VVZZT0dEOE5qY0xTZ0VDeHZYY18xbWpCd21fX1NyU3owbkUteDFhSldydmhyWFF6RlFFWms4WlZoNUNqbF9VTi1wNWo5aE9Meg?oc=5",
+      "source": "SBI証券",
+      "publishedAt": "Tue, 24 Nov 2026 05:00:00 GMT"
     }
   ],
   "signal": "bear_caution",

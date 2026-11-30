@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-11-27T17:24:02.779Z",
-  "asOfDate": "2026-11-26",
-  "price": 57499.16,
-  "sma25": 60815.82,
-  "sma75": 64485.68,
-  "deviationPct": -5.45,
-  "rsi14": 40.3,
-  "vol25AnnualizedPct": 37.2,
+  "updatedAt": "2026-11-30T20:08:07.010Z",
+  "asOfDate": "2026-11-27",
+  "price": 58711.11,
+  "sma25": 60579.42,
+  "sma75": 64384.49,
+  "deviationPct": -3.08,
+  "rsi14": 54,
+  "vol25AnnualizedPct": 37.8,
   "trend": "down",
   "overheat": "neutral",
   "highVol": true,
@@ -14,16 +14,16 @@
   "nextTrigger": null,
   "macro": {
     "usdjpy": {
-      "value": 159.524,
-      "changePct": 0.19
+      "value": 159.527,
+      "changePct": 0.15
     },
     "sp500": {
-      "value": 7287.25,
-      "changePct": 1.45
+      "value": 7346.88,
+      "changePct": 0.68
     },
     "vix": {
-      "value": 24.85,
-      "changePct": -7.28
+      "value": 21.99,
+      "changePct": -7.64
     }
   },
   "macroAssessment": {
@@ -34,55 +34,49 @@
   "conviction": {
     "level": 1,
     "levelLabel": "弱い",
-    "successRatePct": 37.1,
-    "avgForwardReturnPct": 1.15,
-    "sampleSize": 318,
+    "successRatePct": 37.3,
+    "avgForwardReturnPct": 1.14,
+    "sampleSize": 319,
     "horizonDays": 10,
     "lowSample": false,
     "noEdge": true
   },
   "news": [
     {
-      "title": "東証14時 日経平均は上値追い続く 1100円超高 東エレクなど高い",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zY3FxSm1FQm1IVGRFRG0tUjNZNWhYcmg0cnlkWmt5M25zbl9LdzJTMWJGVjRHb1M2UTV6bFAycV9ENzJiTDFEejAxNnVDR0NBLUw5X080ck4wNFZIV0hPaXItb0hkZmdqSWRVcA?oc=5",
-      "source": "日本経済新聞",
-      "publishedAt": "Fri, 27 Nov 2026 05:11:25 GMT"
-    },
-    {
-      "title": "日経平均終値、１２１１円高の５万８７１１円…２日連続で上昇",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Bc2FKYXZPUzVVSVpxU0xhNTVEbUhDR195X1ZaX284bTkteS16VkhieTNqVmJNeDBnN0JzTEJ5Tmx0cml6NTM1c1dGMjF0VXhENFp2MV92ZnR1MU56WndQR2dfVWw?oc=5",
-      "source": "読売新聞",
-      "publishedAt": "Fri, 27 Nov 2026 06:40:00 GMT"
-    },
-    {
-      "title": "【テクニカル】日経平均株価テクニカル分析－11/24高値を上回る",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5CTkNmZmhLX19ueEFfTTNhLTk4S2ctM0I0STFMWjloZ3lTaktIUVh2WmNMMUZJaUNVR0pGeVduYTN3dW84b2RlNEZ6dzh2U0drb1p2eGtaNHRDTWtSUXRYRTMyOA?oc=5",
-      "source": "外為どっとコム",
-      "publishedAt": "Fri, 27 Nov 2026 16:03:06 GMT"
-    },
-    {
-      "title": "キオクシアHD株に底入れの兆し-日経平均で最割安､還元期待も追い風に",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zZV9lU1M5NVZyRkhmXzMwNlh4ZjFIZ0hpNU0wSDB3Q3Rhb3dVYk82Y1A0VjFZWThfQ0tGTUliN0NWMHpQcnROdkk2MThaWUtNRGhZb0dmSnlFMi0wY3FQQThpOUdVN0E?oc=5",
+      "title": "日経平均株価 一時1300円以上値上がり 節目の6万円台回復する場面も",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9mTzVXazJfdnk1QWlPc216ZkVPX2Fna0VzOFAzUjhObnJBazc0cnMwRlNrVlY0TzhzTUxkbGtqaDJraDJWQjA2VzJzakdaQ2ZpbDNjRWZ0Zw?oc=5",
       "source": "TBS NEWS DIG",
-      "publishedAt": "Fri, 27 Nov 2026 01:23:00 GMT"
+      "publishedAt": "Mon, 30 Nov 2026 05:31:22 GMT"
     },
     {
-      "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (11月27日記）",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MbGQwSlcwNEJsUUxrY05kWHdMZ1VnajZSZ25GUzNlbERpeTF4YS1tLVpoQnVabDU2ZEFBTXBVUFNLSktqbWJlVkhteUxCZk5qZzN2Y01OY2xlYnVFdlYtUg?oc=5",
-      "source": "株探",
-      "publishedAt": "Thu, 26 Nov 2026 23:15:30 GMT"
+      "title": "【見通し】株式明日の戦略ーキオクシアが急騰し日経平均は6万円台回復、AI関連の復活なるか",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5RaW15VE4xQ2dpZVBKc1h6aGJlTjhCR3FnZWlnRXk5aEtDUkpBLXhFYnQza2VCRUNvT29Fc1dlbkpLSENheTdjR0U2VTJKWFRYODl4blhYa1pUeTZkQUVvNm11dw?oc=5",
+      "source": "外為どっとコム",
+      "publishedAt": "Mon, 30 Nov 2026 18:50:00 GMT"
+    },
+    {
+      "title": "日経平均株価の指数情報・推移",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SRDk1ZENIQUIzSUZyMHZRNHpCR2xlcTI5UTJRYXVoMDBrM3BmNndBT29vV0dDZWdQazZHb2tURGZNYy1OMU93R0kyUUZUT3VmU2VhbA?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "publishedAt": "Mon, 30 Nov 2026 15:03:43 GMT"
+    },
+    {
+      "title": "【テクニカル】日経平均株価テクニカル分析－6万円台を回復",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QZjc3d3UwbEhvMENUVXdtckdfS1hzQUNWZVJnMGFCa2JwaDY1U1gycTV6elYwLVpjRHhiX2hySTFTVXRGSFFiT1pnQ3ZSOU9FUW9rS3V2MUo2Q3duNHBhcXdITQ?oc=5",
+      "source": "外為どっとコム",
+      "publishedAt": "Mon, 30 Nov 2026 15:51:49 GMT"
+    },
+    {
+      "title": "日経平均は上昇 60,000円台回復を探るも荒い値動きが続くか",
+      "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPTGNrZTVES3hsMkdwNHZoMHBUYjRKaWRvX2xDRGZtZVV5UERjZHR1cUI3QTRzMkRTVG5tbUxBOVR3M19XdUVaWkhhMHVkOTBUZTJSRDdmd3dJV2ZoekVkX0JySC1Tclp4NE5RNGZ0bkZuUnE0ZkhrMTZmUUxXcXU3eFl2S1dLZE5wQ2h3ZGdpZlBzODhJVDFlZWk4R0l2MzMxOVBVX2hpcThacExXRWVKVWZCODM4M1p2UjlHaUFFRmVtYTcta0dUc0QyU0E4MGw3Y0pNVjhJaG5Bc0hZb1F3NzlibnRDZ1N1UDNfN1BCaDJrY2dvU25fV25CVm1CbnJlZ29BRi1wSzhrMGMxVzd5UXFucEREa3p1bFN6eVVmeU1LRlRfWTcxSmJQMDBPd1RPWjE2Q0Y3NDNSZ3ZvWTRXSTloMmZjZ1pFQ19LRVM1bU5SdTM1WlhpRjNUNWs3eG9fbFlaY0VJRnBIdlR4?oc=5",
+      "source": "SBI証券",
+      "publishedAt": "Mon, 30 Nov 2026 09:51:06 GMT"
     }
   ],
   "signal": "bear",
   "headline": "ベア型優勢",
   "rationale": "日経平均は下降トレンド(終値<25日線<75日線)で、RSIも売られすぎではありません。",
   "history": [
-    {
-      "date": "2026-05-19",
-      "close": 60550.59,
-      "sma25": 59944.29,
-      "sma75": 56497.06
-    },
     {
       "date": "2026-05-20",
       "close": 59804.41,
@@ -856,6 +850,12 @@
       "close": 57499.16,
       "sma25": 60815.82,
       "sma75": 64485.68
+    },
+    {
+      "date": "2026-11-27",
+      "close": 58711.11,
+      "sma25": 60579.42,
+      "sma75": 64384.49
     }
   ]
 }

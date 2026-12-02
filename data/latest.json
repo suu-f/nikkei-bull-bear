@@ -1,100 +1,79 @@
 {
-  "updatedAt": "2026-11-30T20:08:07.010Z",
-  "asOfDate": "2026-11-27",
-  "price": 58711.11,
-  "sma25": 60579.42,
-  "sma75": 64384.49,
-  "deviationPct": -3.08,
-  "rsi14": 54,
-  "vol25AnnualizedPct": 37.8,
-  "trend": "down",
+  "updatedAt": "2026-12-02T04:16:40.709Z",
+  "asOfDate": "2026-12-02",
+  "price": 60950.17,
+  "sma25": 60322.86,
+  "sma75": 64159.38,
+  "deviationPct": 1.04,
+  "rsi14": 49,
+  "vol25AnnualizedPct": 38.1,
+  "trend": "mixed",
   "overheat": "neutral",
   "highVol": true,
   "crossSignal": null,
-  "nextTrigger": null,
+  "nextTrigger": {
+    "direction": "below",
+    "level": 60322.86,
+    "distancePct": 1.03,
+    "resultingSignal": "bear",
+    "note": "終値が25日線を下抜けるとベア型優勢に転換します"
+  },
   "macro": {
     "usdjpy": {
-      "value": 159.527,
-      "changePct": 0.15
+      "value": 160.745,
+      "changePct": 0.71
     },
     "sp500": {
-      "value": 7346.88,
-      "changePct": 0.68
+      "value": 7404.2,
+      "changePct": 0.81
     },
     "vix": {
-      "value": 21.99,
-      "changePct": -7.64
+      "value": 19.26,
+      "changePct": -12.3
     }
   },
   "macroAssessment": {
     "bias": "supportive_bull",
-    "vixStatus": "caution"
+    "vixStatus": "calm"
   },
-  "macroNote": "テクニカルはベア型優勢ですが、為替・米国株など外部環境は逆風気味です。",
-  "conviction": {
-    "level": 1,
-    "levelLabel": "弱い",
-    "successRatePct": 37.3,
-    "avgForwardReturnPct": 1.14,
-    "sampleSize": 319,
-    "horizonDays": 10,
-    "lowSample": false,
-    "noEdge": true
-  },
+  "macroNote": null,
+  "conviction": null,
   "news": [
     {
-      "title": "日経平均株価 一時1300円以上値上がり 節目の6万円台回復する場面も",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9mTzVXazJfdnk1QWlPc216ZkVPX2Fna0VzOFAzUjhObnJBazc0cnMwRlNrVlY0TzhzTUxkbGtqaDJraDJWQjA2VzJzakdaQ2ZpbDNjRWZ0Zw?oc=5",
-      "source": "TBS NEWS DIG",
-      "publishedAt": "Mon, 30 Nov 2026 05:31:22 GMT"
+      "title": "日経平均、1400円超高＝東京株式（時事通信）",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LNFY4OU1mTDZ3XzNnTmtyclJpSHN6N0pna3RiVjdNRW1zSFJnTDFmQ1hCNHJtMWllV095VHdwOEdWb1FwOW5Hczk1MWdUcmhLSkV4MVppZDNxZ0J0LThuUEd4a2V3VXpFT3hhVUVPX3RhUzc3SWRya09QOExxNkU?oc=5",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "Wed, 02 Dec 2026 01:30:17 GMT"
     },
     {
-      "title": "【見通し】株式明日の戦略ーキオクシアが急騰し日経平均は6万円台回復、AI関連の復活なるか",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5RaW15VE4xQ2dpZVBKc1h6aGJlTjhCR3FnZWlnRXk5aEtDUkpBLXhFYnQza2VCRUNvT29Fc1dlbkpLSENheTdjR0U2VTJKWFRYODl4blhYa1pUeTZkQUVvNm11dw?oc=5",
-      "source": "外為どっとコム",
-      "publishedAt": "Mon, 30 Nov 2026 18:50:00 GMT"
+      "title": "東証大引け 日経平均は4日続伸 配当再投資や先物買いが押し上げ",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XUzZ1aHJMU3U5Q3BIcUE0ajhmRnZfOC1CaHZoaTdfZk1mbWU4TV9zREFGS09adU1RSWRCZ3BjTTUwTUVWbUFWWWx3dUljNU13eWdVcF9lZ1ZRcTA1SDl0ZS1Kd3phbGE4NnE2ZQ?oc=5",
+      "source": "日本経済新聞",
+      "publishedAt": "Tue, 01 Dec 2026 06:46:54 GMT"
     },
     {
-      "title": "日経平均株価の指数情報・推移",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SRDk1ZENIQUIzSUZyMHZRNHpCR2xlcTI5UTJRYXVoMDBrM3BmNndBT29vV0dDZWdQazZHb2tURGZNYy1OMU93R0kyUUZUT3VmU2VhbA?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "publishedAt": "Mon, 30 Nov 2026 15:03:43 GMT"
+      "title": "13時の日経平均は582円高の6万938円、東エレクが147.15円押し上げ",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Ia0hJWGpEb05UQkFnOUFkcHhDUHZ4b3pEVk43anQ0ODFrTnB4eTBKWFpsSUdVQ190NnFPWTM0aHBXcDVRcWlQZTZSckdWWnZfVVE?oc=5",
+      "source": "株探",
+      "publishedAt": "Wed, 02 Dec 2026 04:01:02 GMT"
     },
     {
-      "title": "【テクニカル】日経平均株価テクニカル分析－6万円台を回復",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QZjc3d3UwbEhvMENUVXdtckdfS1hzQUNWZVJnMGFCa2JwaDY1U1gycTV6elYwLVpjRHhiX2hySTFTVXRGSFFiT1pnQ3ZSOU9FUW9rS3V2MUo2Q3duNHBhcXdITQ?oc=5",
-      "source": "外為どっとコム",
-      "publishedAt": "Mon, 30 Nov 2026 15:51:49 GMT"
+      "title": "〔東京株式〕上げ幅縮小＝AI株に買い、利食い売りも（2日後場寄り付き）（時事通信）",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Qbm5tcE1zN3lid3Zobnp3X1lfWnFSSlRuZHlGMHVCWnpXeVBhV0Q1VGRzNWhacDVjblF4bi1ZQnRLV1VsUU9tRTRGT2F0dkdpVzZ1bHRzOFhpZ040RHFxQTJsNDNOMWhuRU1JaThXZS1hZW0xQUpyOHBCVTJtdUE?oc=5",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "Wed, 02 Dec 2026 04:00:18 GMT"
     },
     {
-      "title": "日経平均は上昇 60,000円台回復を探るも荒い値動きが続くか",
-      "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPTGNrZTVES3hsMkdwNHZoMHBUYjRKaWRvX2xDRGZtZVV5UERjZHR1cUI3QTRzMkRTVG5tbUxBOVR3M19XdUVaWkhhMHVkOTBUZTJSRDdmd3dJV2ZoekVkX0JySC1Tclp4NE5RNGZ0bkZuUnE0ZkhrMTZmUUxXcXU3eFl2S1dLZE5wQ2h3ZGdpZlBzODhJVDFlZWk4R0l2MzMxOVBVX2hpcThacExXRWVKVWZCODM4M1p2UjlHaUFFRmVtYTcta0dUc0QyU0E4MGw3Y0pNVjhJaG5Bc0hZb1F3NzlibnRDZ1N1UDNfN1BCaDJrY2dvU25fV25CVm1CbnJlZ29BRi1wSzhrMGMxVzd5UXFucEREa3p1bFN6eVVmeU1LRlRfWTcxSmJQMDBPd1RPWjE2Q0Y3NDNSZ3ZvWTRXSTloMmZjZ1pFQ19LRVM1bU5SdTM1WlhpRjNUNWs3eG9fbFlaY0VJRnBIdlR4?oc=5",
-      "source": "SBI証券",
-      "publishedAt": "Mon, 30 Nov 2026 09:51:06 GMT"
+      "title": "東証後場寄り 日経平均は上げ幅縮小 ソフトバンクGが下げに転じる",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4bmt0RC1ydkNzTHQ4ZmZzQjNlVFE0MFl5cnEyYU1nUTdMb09YSUhmZml4S2xXWG14eldVVjdrRk1BT01BWmdwQVNacnZGcWdPSkpkUjBHd2paNGJpT1d5d1JyNHprckVhcVNJdg?oc=5",
+      "source": "日本経済新聞",
+      "publishedAt": "Wed, 02 Dec 2026 04:07:07 GMT"
     }
   ],
-  "signal": "bear",
-  "headline": "ベア型優勢",
-  "rationale": "日経平均は下降トレンド(終値<25日線<75日線)で、RSIも売られすぎではありません。",
+  "signal": "wait",
+  "headline": "様子見(トレンド不明瞭)",
+  "rationale": "終値・25日線・75日線の並びが揃っておらず、方向感がはっきりしません。",
   "history": [
-    {
-      "date": "2026-05-20",
-      "close": 59804.41,
-      "sma25": 60100.65,
-      "sma75": 56589.32
-    },
-    {
-      "date": "2026-05-21",
-      "close": 61684.14,
-      "sma25": 60291.05,
-      "sma75": 56700.66
-    },
-    {
-      "date": "2026-05-22",
-      "close": 63339.07,
-      "sma25": 60564.5,
-      "sma75": 56833.73
-    },
     {
       "date": "2026-05-25",
       "close": 65158.19,
@@ -856,6 +835,24 @@
       "close": 58711.11,
       "sma25": 60579.42,
       "sma75": 64384.49
+    },
+    {
+      "date": "2026-11-30",
+      "close": 60070.75,
+      "sma25": 60465.93,
+      "sma75": 64309.66
+    },
+    {
+      "date": "2026-12-01",
+      "close": 60355.85,
+      "sma25": 60372.44,
+      "sma75": 64239.64
+    },
+    {
+      "date": "2026-12-02",
+      "close": 60950.17,
+      "sma25": 60322.86,
+      "sma75": 64159.38
     }
   ]
 }

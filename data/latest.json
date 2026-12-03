@@ -1,85 +1,79 @@
 {
-  "updatedAt": "2026-12-02T04:16:40.709Z",
-  "asOfDate": "2026-12-02",
-  "price": 60950.17,
-  "sma25": 60322.86,
-  "sma75": 64159.38,
-  "deviationPct": 1.04,
-  "rsi14": 49,
-  "vol25AnnualizedPct": 38.1,
+  "updatedAt": "2026-12-03T08:54:34.914Z",
+  "asOfDate": "2026-12-03",
+  "price": 61609.9,
+  "sma25": 60243.83,
+  "sma75": 64076.29,
+  "deviationPct": 2.27,
+  "rsi14": 52.7,
+  "vol25AnnualizedPct": 37.9,
   "trend": "mixed",
   "overheat": "neutral",
   "highVol": true,
   "crossSignal": null,
   "nextTrigger": {
     "direction": "below",
-    "level": 60322.86,
-    "distancePct": 1.03,
+    "level": 60243.83,
+    "distancePct": 2.22,
     "resultingSignal": "bear",
     "note": "終値が25日線を下抜けるとベア型優勢に転換します"
   },
   "macro": {
     "usdjpy": {
-      "value": 160.745,
-      "changePct": 0.71
+      "value": 160.653,
+      "changePct": -0.04
     },
     "sp500": {
-      "value": 7404.2,
-      "changePct": 0.81
+      "value": 7401.26,
+      "changePct": -0.04
     },
     "vix": {
-      "value": 19.26,
-      "changePct": -12.3
+      "value": 18.88,
+      "changePct": 2.72
     }
   },
   "macroAssessment": {
-    "bias": "supportive_bull",
+    "bias": "supportive_bear",
     "vixStatus": "calm"
   },
   "macroNote": null,
   "conviction": null,
   "news": [
     {
-      "title": "日経平均、1400円超高＝東京株式（時事通信）",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LNFY4OU1mTDZ3XzNnTmtyclJpSHN6N0pna3RiVjdNRW1zSFJnTDFmQ1hCNHJtMWllV095VHdwOEdWb1FwOW5Hczk1MWdUcmhLSkV4MVppZDNxZ0J0LThuUEd4a2V3VXpFT3hhVUVPX3RhUzc3SWRya09QOExxNkU?oc=5",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "Wed, 02 Dec 2026 01:30:17 GMT"
-    },
-    {
-      "title": "東証大引け 日経平均は4日続伸 配当再投資や先物買いが押し上げ",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XUzZ1aHJMU3U5Q3BIcUE0ajhmRnZfOC1CaHZoaTdfZk1mbWU4TV9zREFGS09adU1RSWRCZ3BjTTUwTUVWbUFWWWx3dUljNU13eWdVcF9lZ1ZRcTA1SDl0ZS1Kd3phbGE4NnE2ZQ?oc=5",
+      "title": "東証大引け 日経平均6日続伸 6万1000円台回復 AI関連に見直し買い",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1b1Y4QXRJdVFMUW1GNlhkTl9JTzg3c28zdEtqbnh6WlVZVVBsVF9qQzdMbmNmanhCd2t0TVlqRzBiVE5DMXYybi1DX3BMYXV2Z1RuTGdaUWtRVU51Qnpnb2dJUldEQ1czS0M5bQ?oc=5",
       "source": "日本経済新聞",
-      "publishedAt": "Tue, 01 Dec 2026 06:46:54 GMT"
+      "publishedAt": "Thu, 03 Dec 2026 06:52:15 GMT"
     },
     {
-      "title": "13時の日経平均は582円高の6万938円、東エレクが147.15円押し上げ",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Ia0hJWGpEb05UQkFnOUFkcHhDUHZ4b3pEVk43anQ0ODFrTnB4eTBKWFpsSUdVQ190NnFPWTM0aHBXcDVRcWlQZTZSckdWWnZfVVE?oc=5",
+      "title": "東証10時 日経平均は堅調 主力銘柄に買い",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03dzliZGpfeXdUc205NzdYaGVSSGhDeUp2WDY1Q1dkaVhGMVRJN2FaRWY5cmV3VzJVQ2VoWENCSHBwN3JtTGJsUXJ3b2FMTmRFaEJGTzdPaUZBTndRbXlsblBBWUphOWFHZTFSWg?oc=5",
+      "source": "日本経済新聞",
+      "publishedAt": "Thu, 03 Dec 2026 01:18:22 GMT"
+    },
+    {
+      "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月3日記）",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tczA1WXBFYm5kcUZzVmo2cGtzNDJrbXl4RGdOLVB5OENubzJaZVVqbXpTclU2X3ZJS3hhLVgyUVY3OXJwWW1YYjNacTc0NVo0UTRDRFBUaHhWWUEyZ3I1cQ?oc=5",
       "source": "株探",
-      "publishedAt": "Wed, 02 Dec 2026 04:01:02 GMT"
+      "publishedAt": "Wed, 02 Dec 2026 23:13:19 GMT"
     },
     {
-      "title": "〔東京株式〕上げ幅縮小＝AI株に買い、利食い売りも（2日後場寄り付き）（時事通信）",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Qbm5tcE1zN3lid3Zobnp3X1lfWnFSSlRuZHlGMHVCWnpXeVBhV0Q1VGRzNWhacDVjblF4bi1ZQnRLV1VsUU9tRTRGT2F0dkdpVzZ1bHRzOFhpZ040RHFxQTJsNDNOMWhuRU1JaThXZS1hZW0xQUpyOHBCVTJtdUE?oc=5",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "Wed, 02 Dec 2026 04:00:18 GMT"
+      "title": "日経平均寄与度ランキング（大引け）～日経平均は大幅に6日続伸、アドバンテストやソフトバンクGが2銘柄で約614円分押上",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORGxLUGNWZEhYUEZfVzZUY3BMOERNN0s1SUZ6MkY5bkYzSU8wSkpIOFlDWHBtOTVlMVp2b2J1UDg0aTJyMVljVmlxU0NhbkJuektFX1pqWTN2Y1VyeUNLajBEVkFEQ0hPcmNsMmpoZjlRYVBCdHdNbDM2cFdyZmpuOC1LclpmRkU?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "publishedAt": "Thu, 03 Dec 2026 07:47:44 GMT"
     },
     {
-      "title": "東証後場寄り 日経平均は上げ幅縮小 ソフトバンクGが下げに転じる",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4bmt0RC1ydkNzTHQ4ZmZzQjNlVFE0MFl5cnEyYU1nUTdMb09YSUhmZml4S2xXWG14eldVVjdrRk1BT01BWmdwQVNacnZGcWdPSkpkUjBHd2paNGJpT1d5d1JyNHprckVhcVNJdg?oc=5",
-      "source": "日本経済新聞",
-      "publishedAt": "Wed, 02 Dec 2026 04:07:07 GMT"
+      "title": "【日本株】2027年の日経平均は7万7000円へ！金利上昇を考慮したPBROEモデルで予想",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0yT1p0dEttOUR0N3B1SEwyQm03VlZMaXczdGhuTmNfUVZja0w4MmZLMGdoRkF2ajM2c2FBclBzamdubHVSZDFkbEhHbnJtTUY2RDA1SNIBV0FVX3lxTE00d2puaThMVlBSaUR1X3p4VmM5VGYySWszU19RcXBXeEtqdVZRWm1FRHhUSDBsU2lma0paakRwSjJFU05sSEMtMnRlR2RBOEM3X19EYVZXZw?oc=5",
+      "source": "マネクリ",
+      "publishedAt": "Wed, 02 Dec 2026 07:20:00 GMT"
     }
   ],
   "signal": "wait",
   "headline": "様子見(トレンド不明瞭)",
   "rationale": "終値・25日線・75日線の並びが揃っておらず、方向感がはっきりしません。",
   "history": [
-    {
-      "date": "2026-05-25",
-      "close": 65158.19,
-      "sma25": 60855.74,
-      "sma75": 56990.83
-    },
     {
       "date": "2026-05-26",
       "close": 64996.09,
@@ -850,9 +844,15 @@
     },
     {
       "date": "2026-12-02",
-      "close": 60950.17,
-      "sma25": 60322.86,
-      "sma75": 64159.38
+      "close": 60632.73,
+      "sma25": 60310.16,
+      "sma75": 64155.14
+    },
+    {
+      "date": "2026-12-03",
+      "close": 61609.9,
+      "sma25": 60243.83,
+      "sma75": 64076.29
     }
   ]
 }

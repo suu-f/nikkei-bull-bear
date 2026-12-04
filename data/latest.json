@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T08:54:34.914Z",
+  "updatedAt": "2026-12-04T15:49:53.143Z",
   "asOfDate": "2026-12-03",
   "price": 61609.9,
   "sma25": 60243.83,
@@ -20,54 +20,54 @@
   },
   "macro": {
     "usdjpy": {
-      "value": 160.653,
-      "changePct": -0.04
+      "value": 160.544,
+      "changePct": -0.02
     },
     "sp500": {
-      "value": 7401.26,
-      "changePct": -0.04
+      "value": 7313.59,
+      "changePct": -1.25
     },
     "vix": {
-      "value": 18.88,
-      "changePct": 2.72
+      "value": 21.45,
+      "changePct": 16.2
     }
   },
   "macroAssessment": {
     "bias": "supportive_bear",
-    "vixStatus": "calm"
+    "vixStatus": "caution"
   },
   "macroNote": null,
   "conviction": null,
   "news": [
     {
-      "title": "東証大引け 日経平均6日続伸 6万1000円台回復 AI関連に見直し買い",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1b1Y4QXRJdVFMUW1GNlhkTl9JTzg3c28zdEtqbnh6WlVZVVBsVF9qQzdMbmNmanhCd2t0TVlqRzBiVE5DMXYybi1DX3BMYXV2Z1RuTGdaUWtRVU51Qnpnb2dJUldEQ1czS0M5bQ?oc=5",
+      "title": "日経平均終値1665円安、6万円割れ 「OpenAI苦戦」で半導体売り",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXMGRNQ1ExSFhYenNsc2ttXzlDWFl4cTFLRk03SFVmSGl2NVNMaUZ6V0lkTGxmOHNYZ3l1QUM3REw5SnZMUnM0di1DUlVKUlRjNHdReTdWVm9HeWFRS1BPSkVlVHFrSDlhNzBlbw?oc=5",
       "source": "日本経済新聞",
-      "publishedAt": "Thu, 03 Dec 2026 06:52:15 GMT"
+      "publishedAt": "Fri, 04 Dec 2026 02:55:47 GMT"
     },
     {
-      "title": "東証10時 日経平均は堅調 主力銘柄に買い",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03dzliZGpfeXdUc205NzdYaGVSSGhDeUp2WDY1Q1dkaVhGMVRJN2FaRWY5cmV3VzJVQ2VoWENCSHBwN3JtTGJsUXJ3b2FMTmRFaEJGTzdPaUZBTndRbXlsblBBWUphOWFHZTFSWg?oc=5",
-      "source": "日本経済新聞",
-      "publishedAt": "Thu, 03 Dec 2026 01:18:22 GMT"
-    },
-    {
-      "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月3日記）",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tczA1WXBFYm5kcUZzVmo2cGtzNDJrbXl4RGdOLVB5OENubzJaZVVqbXpTclU2X3ZJS3hhLVgyUVY3OXJwWW1YYjNacTc0NVo0UTRDRFBUaHhWWUEyZ3I1cQ?oc=5",
-      "source": "株探",
-      "publishedAt": "Wed, 02 Dec 2026 23:13:19 GMT"
-    },
-    {
-      "title": "日経平均寄与度ランキング（大引け）～日経平均は大幅に6日続伸、アドバンテストやソフトバンクGが2銘柄で約614円分押上",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORGxLUGNWZEhYUEZfVzZUY3BMOERNN0s1SUZ6MkY5bkYzSU8wSkpIOFlDWHBtOTVlMVp2b2J1UDg0aTJyMVljVmlxU0NhbkJuektFX1pqWTN2Y1VyeUNLajBEVkFEQ0hPcmNsMmpoZjlRYVBCdHdNbDM2cFdyZmpuOC1LclpmRkU?oc=5",
+      "title": "日経平均が後場急落、オープンＡＩ不振報道とトランプ氏発言で半導体株に売り(ウエルスアドバイザー)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSWtCUmdsTmlhNUpvZEZUTGdCZjRxVENXNzREOUkzMG5heEUxaUgwTWlHeWtraVZfTFo3Ymx2OVl4cDNQb0dlM2lqQjBETzU1QmNFblhna28wSjhDbEJwZzhPaUMzRTRTRWFOc2p2ZnF6bndRMS14U2l3bm1VV0lhYmM0bjdEeTQ?oc=5",
       "source": "Yahoo!ファイナンス",
-      "publishedAt": "Thu, 03 Dec 2026 07:47:44 GMT"
+      "publishedAt": "Fri, 04 Dec 2026 04:28:13 GMT"
     },
     {
-      "title": "【日本株】2027年の日経平均は7万7000円へ！金利上昇を考慮したPBROEモデルで予想",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0yT1p0dEttOUR0N3B1SEwyQm03VlZMaXczdGhuTmNfUVZja0w4MmZLMGdoRkF2ajM2c2FBclBzamdubHVSZDFkbEhHbnJtTUY2RDA1SNIBV0FVX3lxTE00d2puaThMVlBSaUR1X3p4VmM5VGYySWszU19RcXBXeEtqdVZRWm1FRHhUSDBsU2lma0paakRwSjJFU05sSEMtMnRlR2RBOEM3X19EYVZXZw?oc=5",
+      "title": "【速報】日経平均株価 一時1500円以上値下がり オープンAIの売上高見通しが社内目標を下回ることが影響か",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBROHJWTXFhSVRKdS1QUTloV2VoazBqVXhhVHRoRl9WSUhjU2YzQzE5NGJGNnJldVdoMW5IQ3ZfeXhmUWZIaDBUWG1IQTFPSVl5OWZUWXJjOA?oc=5",
+      "source": "TBS NEWS DIG",
+      "publishedAt": "Fri, 04 Dec 2026 05:38:22 GMT"
+    },
+    {
+      "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月4日記）",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Gb1JvaDRrb2ZmOGsxVG1nMnpmLW1LMzRNbm85bzdGdHFZZDVXeUJreUFPRlZjMTJTQWJidF9hX3JicUpNbTFpdjZjbGJDMThnOUx2S25aSGtKUTZrdnZkMQ?oc=5",
+      "source": "株探",
+      "publishedAt": "Thu, 03 Dec 2026 23:05:54 GMT"
+    },
+    {
+      "title": "（まとめ）日経平均は1,665円安の59,944円で7日ぶりに反落　今晩は米雇用統計",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8ta0N0ZzJxSWRuak1sd0pvRThXVXdTNVZKMFdFUUtiTGdUM1c1N2lDYTlweW05Tk5lQjhxbDVIUWNzUjRhdU4zdmRtYXFZQzVxQnVFSNIBV0FVX3lxTE9wVU0yX1Utem5zelBGVXFTRUZuUVM3Q0xWbXphN24zYUtpbkhDbFFRZGlRVkhRY3pzVVlTUk1HV1BrMTBoemlUVTl1NzYxTlExVnp6LVRtNA?oc=5",
       "source": "マネクリ",
-      "publishedAt": "Wed, 02 Dec 2026 07:20:00 GMT"
+      "publishedAt": "Fri, 04 Dec 2026 07:27:00 GMT"
     }
   ],
   "signal": "wait",

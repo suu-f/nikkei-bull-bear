@@ -1,35 +1,29 @@
 {
-  "updatedAt": "2026-12-04T15:49:53.143Z",
-  "asOfDate": "2026-12-03",
-  "price": 61609.9,
-  "sma25": 60243.83,
-  "sma75": 64076.29,
-  "deviationPct": 2.27,
-  "rsi14": 52.7,
-  "vol25AnnualizedPct": 37.9,
-  "trend": "mixed",
+  "updatedAt": "2026-12-07T20:41:23.148Z",
+  "asOfDate": "2026-12-04",
+  "price": 59944.73,
+  "sma25": 60083.45,
+  "sma75": 63964.77,
+  "deviationPct": -0.23,
+  "rsi14": 46.3,
+  "vol25AnnualizedPct": 38.6,
+  "trend": "down",
   "overheat": "neutral",
   "highVol": true,
   "crossSignal": null,
-  "nextTrigger": {
-    "direction": "below",
-    "level": 60243.83,
-    "distancePct": 2.22,
-    "resultingSignal": "bear",
-    "note": "終値が25日線を下抜けるとベア型優勢に転換します"
-  },
+  "nextTrigger": null,
   "macro": {
     "usdjpy": {
-      "value": 160.544,
-      "changePct": -0.02
+      "value": 160.344,
+      "changePct": -0.37
     },
     "sp500": {
-      "value": 7313.59,
-      "changePct": -1.25
+      "value": 7217.11,
+      "changePct": -1.1
     },
     "vix": {
-      "value": 21.45,
-      "changePct": 16.2
+      "value": 23.55,
+      "changePct": 8.68
     }
   },
   "macroAssessment": {
@@ -37,49 +31,52 @@
     "vixStatus": "caution"
   },
   "macroNote": null,
-  "conviction": null,
+  "conviction": {
+    "level": 1,
+    "levelLabel": "弱い",
+    "successRatePct": 37,
+    "avgForwardReturnPct": 1.14,
+    "sampleSize": 324,
+    "horizonDays": 10,
+    "lowSample": false,
+    "noEdge": true
+  },
   "news": [
     {
-      "title": "日経平均終値1665円安、6万円割れ 「OpenAI苦戦」で半導体売り",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXMGRNQ1ExSFhYenNsc2ttXzlDWFl4cTFLRk03SFVmSGl2NVNMaUZ6V0lkTGxmOHNYZ3l1QUM3REw5SnZMUnM0di1DUlVKUlRjNHdReTdWVm9HeWFRS1BPSkVlVHFrSDlhNzBlbw?oc=5",
+      "title": "日経平均株価が続落 終値は321円安の5万9623円",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SQ1NsUkdQNnFEYU5ISFk5MkhTdjNlV2dwZlFqaXJBU29aVm50Q29qYkQ0bEhyVGlzYXhMQlpuRS1jNzR5YWhWX2dNSXU2Y09HNHpqNk5yUlFSYmxNMHQ5MHl6Vm9TUE45VGZMdQ?oc=5",
       "source": "日本経済新聞",
-      "publishedAt": "Fri, 04 Dec 2026 02:55:47 GMT"
+      "publishedAt": "Mon, 07 Dec 2026 00:06:42 GMT"
     },
     {
-      "title": "日経平均が後場急落、オープンＡＩ不振報道とトランプ氏発言で半導体株に売り(ウエルスアドバイザー)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSWtCUmdsTmlhNUpvZEZUTGdCZjRxVENXNzREOUkzMG5heEUxaUgwTWlHeWtraVZfTFo3Ymx2OVl4cDNQb0dlM2lqQjBETzU1QmNFblhna28wSjhDbEJwZzhPaUMzRTRTRWFOc2p2ZnF6bndRMS14U2l3bm1VV0lhYmM0bjdEeTQ?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "publishedAt": "Fri, 04 Dec 2026 04:28:13 GMT"
+      "title": "野村HD奥田CEOが占う27年日経平均高値「7万6000円」の重要条件と、警戒すべきAI相場の「逆回転リスク」",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5CcnFlSUJzT2t0bGZlRUt5dlpsblNyangxUTExZWMzSGNtTUttT1R0bTVDTV9ZMTU5STdMZjNtM0p6MlNpOHctV29EYlc?oc=5",
+      "source": "ダイヤモンド・オンライン",
+      "publishedAt": "Sun, 06 Dec 2026 19:55:00 GMT"
     },
     {
-      "title": "【速報】日経平均株価 一時1500円以上値下がり オープンAIの売上高見通しが社内目標を下回ることが影響か",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBROHJWTXFhSVRKdS1QUTloV2VoazBqVXhhVHRoRl9WSUhjU2YzQzE5NGJGNnJldVdoMW5IQ3ZfeXhmUWZIaDBUWG1IQTFPSVl5OWZUWXJjOA?oc=5",
-      "source": "TBS NEWS DIG",
-      "publishedAt": "Fri, 04 Dec 2026 05:38:22 GMT"
+      "title": "今週は年末株高に向けての正念場…アナリストが注目する「カギとなる存在」は？",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HRFNsaXVuRlVFYnd6OUZIS3U0eXpHcm5HcDkzRDJIWDhYT1BqTVhJNDdoaDYwcTlxQ1BVNUpSaFMzdFB5UmswaUdkc2hnaVZwM0Q2VFNCaHNJUQ?oc=5",
+      "source": "トウシル",
+      "publishedAt": "Mon, 07 Dec 2026 03:52:00 GMT"
     },
     {
-      "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月4日記）",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Gb1JvaDRrb2ZmOGsxVG1nMnpmLW1LMzRNbm85bzdGdHFZZDVXeUJreUFPRlZjMTJTQWJidF9hX3JicUpNbTFpdjZjbGJDMThnOUx2S25aSGtKUTZrdnZkMQ?oc=5",
+      "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月7日記）",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4MGhsZEdlSERKWFRwc1dmZmYwbzFnUnVHOXhiSi1hLUxvYUZZa1BxOHF1cE9HTlY1Y3BrQ3hGZFBKYVBadTFId1pGZWxpU0VzaGZQc1hqRExleTdrTExaVw?oc=5",
       "source": "株探",
-      "publishedAt": "Thu, 03 Dec 2026 23:05:54 GMT"
+      "publishedAt": "Sun, 06 Dec 2026 22:45:22 GMT"
     },
     {
-      "title": "（まとめ）日経平均は1,665円安の59,944円で7日ぶりに反落　今晩は米雇用統計",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8ta0N0ZzJxSWRuak1sd0pvRThXVXdTNVZKMFdFUUtiTGdUM1c1N2lDYTlweW05Tk5lQjhxbDVIUWNzUjRhdU4zdmRtYXFZQzVxQnVFSNIBV0FVX3lxTE9wVU0yX1Utem5zelBGVXFTRUZuUVM3Q0xWbXphN24zYUtpbkhDbFFRZGlRVkhRY3pzVVlTUk1HV1BrMTBoemlUVTl1NzYxTlExVnp6LVRtNA?oc=5",
-      "source": "マネクリ",
-      "publishedAt": "Fri, 04 Dec 2026 07:27:00 GMT"
+      "title": "日経平均は2027年に7万円台へ戻るか…資産1億円の個人投資家が描く強気・標準・弱気の3シナリオ（みんかぶマガジン）",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56SjZCclVHYV8wazRrekN3NTBFQkM0Qk9raWw0UWQ4VEdFY1hpdWxjNG5BM2xPWHp1emtGdDI4MVZ2WWhCcE1SdU9iS1pNR2RPSEVucWd3X3M5TExFaXF4ZlZmTXctQ3FuckhYZHdlUmNVZktOTmpIdTBUVTNHSDg?oc=5",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "Mon, 07 Dec 2026 10:10:00 GMT"
     }
   ],
-  "signal": "wait",
-  "headline": "様子見(トレンド不明瞭)",
-  "rationale": "終値・25日線・75日線の並びが揃っておらず、方向感がはっきりしません。",
+  "signal": "bear",
+  "headline": "ベア型優勢",
+  "rationale": "日経平均は下降トレンド(終値<25日線<75日線)で、RSIも売られすぎではありません。",
   "history": [
-    {
-      "date": "2026-05-26",
-      "close": 64996.09,
-      "sma25": 61130.21,
-      "sma75": 57146.47
-    },
     {
       "date": "2026-05-27",
       "close": 64999.41,
@@ -853,6 +850,12 @@
       "close": 61609.9,
       "sma25": 60243.83,
       "sma75": 64076.29
+    },
+    {
+      "date": "2026-12-04",
+      "close": 59944.73,
+      "sma25": 60083.45,
+      "sma75": 63964.77
     }
   ]
 }

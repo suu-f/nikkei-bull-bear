@@ -1,88 +1,79 @@
 {
-  "updatedAt": "2026-12-08T19:27:08.799Z",
-  "asOfDate": "2026-12-07",
-  "price": 59623.36,
-  "sma25": 59882,
-  "sma75": 63843.56,
-  "deviationPct": -0.43,
-  "rsi14": 49.9,
-  "vol25AnnualizedPct": 38.4,
-  "trend": "down",
+  "updatedAt": "2026-12-09T22:17:30.128Z",
+  "asOfDate": "2026-12-08",
+  "price": 60012.33,
+  "sma25": 59750.89,
+  "sma75": 63720.79,
+  "deviationPct": 0.44,
+  "rsi14": 54,
+  "vol25AnnualizedPct": 38,
+  "trend": "mixed",
   "overheat": "neutral",
   "highVol": true,
   "crossSignal": null,
-  "nextTrigger": null,
+  "nextTrigger": {
+    "direction": "below",
+    "level": 59750.89,
+    "distancePct": 0.44,
+    "resultingSignal": "bear",
+    "note": "終値が25日線を下抜けるとベア型優勢に転換します"
+  },
   "macro": {
     "usdjpy": {
-      "value": 160.782,
-      "changePct": 0.03
+      "value": 160.998,
+      "changePct": 0.42
     },
     "sp500": {
-      "value": 7256.42,
-      "changePct": 0.47
+      "value": 7258.07,
+      "changePct": 0.01
     },
     "vix": {
-      "value": 21.64,
-      "changePct": -6.96
+      "value": 20.73,
+      "changePct": -5.04
     }
   },
   "macroAssessment": {
     "bias": "supportive_bull",
     "vixStatus": "caution"
   },
-  "macroNote": "テクニカルはベア型優勢ですが、為替・米国株など外部環境は逆風気味です。",
-  "conviction": {
-    "level": 1,
-    "levelLabel": "弱い",
-    "successRatePct": 37,
-    "avgForwardReturnPct": 1.14,
-    "sampleSize": 324,
-    "horizonDays": 10,
-    "lowSample": false,
-    "noEdge": true
-  },
+  "macroNote": null,
+  "conviction": null,
   "news": [
     {
-      "title": "東証大引け 日経平均は3日ぶり反発 6万円回復 米株先物上昇で心理改善",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94a3RXNDRxZWJXYlROa25Ibk1HYmViTDVqdEZoMExyVXp3V1l3d3hmaDM4dGs2UTBIc1VmX2V3aFQ4NlV5WmVRd2hCQjkxQWtqWjlPR0hRbFlnZEx3YzdrWnNXNGFGNDhsa2tuMg?oc=5",
+      "title": "東証大引け 日経平均は反落 657円安、キオクシアが大幅安",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1YkpHQ2JadmR4Q0s4ZTRkR2NTbXJMWFROVnVsS2syRnRUbHJhbzNScWxaSEFwVDFGVGZmUnRnczlLUjZWQjhFNmFpUEFLZ3QzMnVOQWFRWG1FWkdDT25HcjhZZXB5RDFENEcxZg?oc=5",
       "source": "日本経済新聞",
-      "publishedAt": "Tue, 08 Dec 2026 06:51:03 GMT"
+      "publishedAt": "Wed, 09 Dec 2026 06:56:23 GMT"
     },
     {
-      "title": "日経平均終値6万円回復 米時間外でエヌビディア上昇、AI警戒は続く",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHdXE4UGZ1MkRVeTJ3RmY5bm9FemhyaXd6TnR3a1NZM3l6V2RqUWQ1NjdGSE93N3ZUcEVYbUhfOHZ4SDRsc3Z1MElnS3pmdWhlMVhuOURaaWo5Y3VYWHlOVlhnbmF5anVrMnBXNQ?oc=5",
-      "source": "日本経済新聞",
-      "publishedAt": "Tue, 08 Dec 2026 02:58:32 GMT"
-    },
-    {
-      "title": "日経平均株価、27年末に2割高 アバディーン・ジャパンの荒川氏",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0aW5lb0ZlQ3RrbWxsN0hLUUdRREpkQzh2ay1rdV9maEp0Z0R4U0pxWkRHUVVjQVRSNk5LQWN1QkR4OVhYRUNNRnJLWVdMMzIxNGVtZy10aTRydTRGdkNKWDZwUUVmdmhoNUVuXw?oc=5",
-      "source": "日本経済新聞",
-      "publishedAt": "Tue, 08 Dec 2026 19:00:00 GMT"
-    },
-    {
-      "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月8日記）",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PYVN1b2duM1ZEUDk5dWU3VHhJUVNyS2VhcWszTlBhd084UGtKZmdmdzNYMDFOY0hoRFcxdDA1Q3NkSHBwcW0xekpfcEtMMnJkdVVsSXZNR0VPa0lJMWdZbg?oc=5",
+      "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月9日記）",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43SDJTRGM4dVoxZVNyU2U4R0twMWxwaFdpemdvVEZ5R3ZrRlF1cEFyUmpEUzJrTDZVUWsxdHpsSDQ1MElNM1E0aWpGcmJITndnM3QtaXlrX3J6S1ZzTHFOUw?oc=5",
       "source": "株探",
-      "publishedAt": "Mon, 07 Dec 2026 23:22:57 GMT"
+      "publishedAt": "Tue, 08 Dec 2026 23:17:14 GMT"
     },
     {
-      "title": "日経平均「一時1,000円安」から6万円回復…エヌビディア報道で買い戻しが殺到した〈プライム値上がり1位銘柄〉の正体【12月8日の国内株式市場概況】（THE GOLD ONLINE（ゴールドオンライン））",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uWWFjaTdpSGpPdEg3VnI4UHdkYUtQWFVZOFZqdU5qTEFweVRXcEJiTDVDT09Hc25zbHJDUGpoSEFBeDNrbkJiR09BelN3N1dSbnIwVTNtMy16Qkw5di1vR1BPM00wU0dPM1A5VWZUOUpEYUlPR21NdHRfVTZsdVE?oc=5",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "Tue, 08 Dec 2026 08:12:16 GMT"
+      "title": "ＮＹ各市場 ５時台 ダウ平均は１８６ドル安 シカゴ日経平均先物は６万２２０円",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE83eTRlQkdxczFHTWRWYVlMaVhCbkdtSHE3TXR2amFwUTRhTmpDZWlJS0hjSUpQb2poOElKTXNDQ3BadGhmd3RLbQ?oc=5",
+      "source": "みんかぶ FX/為替",
+      "publishedAt": "Wed, 09 Dec 2026 20:05:43 GMT"
+    },
+    {
+      "title": "日経225先物テクニカルポイント（10日夜間取引終了時点）",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wWDVrWl9wekhkT09RWmRyZFd4MlJHUmRxcTZ2eEJBSDZyX0xQdFNMX2czNDdmc3psb2pUZ2h6RGIxczVPdWNYdFA0bE9DRFV1VHc?oc=5",
+      "source": "株探",
+      "publishedAt": "Wed, 09 Dec 2026 22:10:16 GMT"
+    },
+    {
+      "title": "ＮＹ各市場 ５時台 ダウ平均は１８６ドル安 シカゴ日経平均先物は６万２２０円",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5HV0ktQlFoQnVxV1BrMF9wclpBa3lhTUpGY0ZGYmxZQUo2Z0xqTF8yM09uX3U1d1lDT240cVYxMXEtZWRFeDFDTm1TX3BRalBvWkE?oc=5",
+      "source": "株探",
+      "publishedAt": "Wed, 09 Dec 2026 20:14:00 GMT"
     }
   ],
-  "signal": "bear",
-  "headline": "ベア型優勢",
-  "rationale": "日経平均は下降トレンド(終値<25日線<75日線)で、RSIも売られすぎではありません。",
+  "signal": "wait",
+  "headline": "様子見(トレンド不明瞭)",
+  "rationale": "終値・25日線・75日線の並びが揃っておらず、方向感がはっきりしません。",
   "history": [
-    {
-      "date": "2026-05-28",
-      "close": 64693.12,
-      "sma25": 61598.14,
-      "sma75": 57444.03
-    },
     {
       "date": "2026-05-29",
       "close": 66329.5,
@@ -856,6 +847,12 @@
       "close": 59623.36,
       "sma25": 59882,
       "sma75": 63843.56
+    },
+    {
+      "date": "2026-12-08",
+      "close": 60012.33,
+      "sma25": 59750.89,
+      "sma75": 63720.79
     }
   ]
 }

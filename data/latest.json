@@ -1,85 +1,82 @@
 {
-  "updatedAt": "2026-12-09T22:17:30.128Z",
-  "asOfDate": "2026-12-08",
-  "price": 60012.33,
-  "sma25": 59750.89,
-  "sma75": 63720.79,
-  "deviationPct": 0.44,
-  "rsi14": 54,
-  "vol25AnnualizedPct": 38,
-  "trend": "mixed",
+  "updatedAt": "2026-12-10T23:58:00.874Z",
+  "asOfDate": "2026-12-09",
+  "price": 59354.99,
+  "sma25": 59601.82,
+  "sma75": 63612.72,
+  "deviationPct": -0.41,
+  "rsi14": 51.1,
+  "vol25AnnualizedPct": 38.1,
+  "trend": "down",
   "overheat": "neutral",
   "highVol": true,
   "crossSignal": null,
-  "nextTrigger": {
-    "direction": "below",
-    "level": 59750.89,
-    "distancePct": 0.44,
-    "resultingSignal": "bear",
-    "note": "終値が25日線を下抜けるとベア型優勢に転換します"
-  },
+  "nextTrigger": null,
   "macro": {
     "usdjpy": {
-      "value": 160.998,
-      "changePct": 0.42
+      "value": 161.636,
+      "changePct": 0.56
     },
     "sp500": {
-      "value": 7258.07,
-      "changePct": 0.01
+      "value": 7046.57,
+      "changePct": -2.91
     },
     "vix": {
-      "value": 20.73,
-      "changePct": -5.04
+      "value": 26.23,
+      "changePct": 26.53
     }
   },
   "macroAssessment": {
-    "bias": "supportive_bull",
-    "vixStatus": "caution"
+    "bias": "mixed",
+    "vixStatus": "risk_off"
   },
-  "macroNote": null,
-  "conviction": null,
+  "macroNote": "VIX(米国の恐怖指数)が高水準で、市場全体がリスクオフ気味です。値動きが荒くなりやすい点に注意してください。",
+  "conviction": {
+    "level": 1,
+    "levelLabel": "弱い",
+    "successRatePct": 36.8,
+    "avgForwardReturnPct": 1.16,
+    "sampleSize": 326,
+    "horizonDays": 10,
+    "lowSample": false,
+    "noEdge": true
+  },
   "news": [
     {
-      "title": "東証大引け 日経平均は反落 657円安、キオクシアが大幅安",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1YkpHQ2JadmR4Q0s4ZTRkR2NTbXJMWFROVnVsS2syRnRUbHJhbzNScWxaSEFwVDFGVGZmUnRnczlLUjZWQjhFNmFpUEFLZ3QzMnVOQWFRWG1FWkdDT25HcjhZZXB5RDFENEcxZg?oc=5",
+      "title": "明日の株式相場に向けて＝日経平均６万円攻防下で「タカ派ＦＲＢ」が残した爪痕",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wU1V3MUdVUGUtX29sNVJ1VTQ0bURyTkVGYTVyRDlsWUM1SzdKY3lhOVVyd19jbmc1NmczWjJoTXFkQmo1V2UtdERXckJxWjh5dVZtTXJCVkdnZGlWYVlzNQ?oc=5",
+      "source": "株探",
+      "publishedAt": "Thu, 10 Dec 2026 08:57:00 GMT"
+    },
+    {
+      "title": "日経平均終値459円高 玉虫色のFOMC、「リリーフラリー」は不発",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kaFBidThwUVJGeWxEUXdqSVZTWXBKd0FlcDNncGU5d2E4NWpDVmVaUlZQOWZqVnlXTEY4Vk5EVTJjemM3QkR1bnBFMXE2cS1vNDhlb0ZFek4wUHp1cU5jX3NwT0FRRjZLZm1URQ?oc=5",
       "source": "日本経済新聞",
-      "publishedAt": "Wed, 09 Dec 2026 06:56:23 GMT"
+      "publishedAt": "Thu, 10 Dec 2026 02:52:44 GMT"
     },
     {
-      "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月9日記）",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43SDJTRGM4dVoxZVNyU2U4R0twMWxwaFdpemdvVEZ5R3ZrRlF1cEFyUmpEUzJrTDZVUWsxdHpsSDQ1MElNM1E0aWpGcmJITndnM3QtaXlrX3J6S1ZzTHFOUw?oc=5",
+      "title": "米国株の急落を受けリスク回避の動きへ／日経225・本日の想定レンジ(フィスコ)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSDJUNTU4SElFMjhSeVRXSGhzNnZtQlpUYTdxNW5xcDQydjFyNTBkMnZ2TURjSGJKV3ZDaFd3N19kOEJuaDY3T3IzcHVScDdmeU5OaGNOcFdPVFRIUUV3QzFWUFVMUnNmVUx5UVozd3pjQkg0RzFVSjIyUmJfejV0UXpIWnltYzA?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "publishedAt": "Thu, 10 Dec 2026 23:25:00 GMT"
+    },
+    {
+      "title": "日経225先物：11日寄り付き＝1700円安、5万8330円",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wZS1iTlR3RG43amYtMnBHYktGdi1IemFOSndPb1I3NWQ1ZmdOd2h6eU91ZUxPeGRzSWJLZ2VqbXp2WWo5amhBX0JfZVNjTkNwR3c?oc=5",
       "source": "株探",
-      "publishedAt": "Tue, 08 Dec 2026 23:17:14 GMT"
+      "publishedAt": "Thu, 10 Dec 2026 23:46:21 GMT"
     },
     {
-      "title": "ＮＹ各市場 ５時台 ダウ平均は１８６ドル安 シカゴ日経平均先物は６万２２０円",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE83eTRlQkdxczFHTWRWYVlMaVhCbkdtSHE3TXR2amFwUTRhTmpDZWlJS0hjSUpQb2poOElKTXNDQ3BadGhmd3RLbQ?oc=5",
-      "source": "みんかぶ FX/為替",
-      "publishedAt": "Wed, 09 Dec 2026 20:05:43 GMT"
-    },
-    {
-      "title": "日経225先物テクニカルポイント（10日夜間取引終了時点）",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wWDVrWl9wekhkT09RWmRyZFd4MlJHUmRxcTZ2eEJBSDZyX0xQdFNMX2czNDdmc3psb2pUZ2h6RGIxczVPdWNYdFA0bE9DRFV1VHc?oc=5",
-      "source": "株探",
-      "publishedAt": "Wed, 09 Dec 2026 22:10:16 GMT"
-    },
-    {
-      "title": "ＮＹ各市場 ５時台 ダウ平均は１８６ドル安 シカゴ日経平均先物は６万２２０円",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5HV0ktQlFoQnVxV1BrMF9wclpBa3lhTUpGY0ZGYmxZQUo2Z0xqTF8yM09uX3U1d1lDT240cVYxMXEtZWRFeDFDTm1TX3BRalBvWkE?oc=5",
-      "source": "株探",
-      "publishedAt": "Wed, 09 Dec 2026 20:14:00 GMT"
+      "title": "日経平均が停滞の中､利回り4.8%の鋼板メーカーは上放れ目前",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8wako3TWJ4bEZzUjM1cUktSElwcDlBRXZ1WU0xS3BKZDd2dWZQVHdmaG9xZkw1a0xpSm41c2pGVGlES2JuaklCY1hOeDdMRF9DUUo3X1dVbw?oc=5",
+      "source": "四季報オンライン",
+      "publishedAt": "Thu, 10 Dec 2026 21:00:00 GMT"
     }
   ],
-  "signal": "wait",
-  "headline": "様子見(トレンド不明瞭)",
-  "rationale": "終値・25日線・75日線の並びが揃っておらず、方向感がはっきりしません。",
+  "signal": "bear",
+  "headline": "ベア型優勢",
+  "rationale": "日経平均は下降トレンド(終値<25日線<75日線)で、RSIも売られすぎではありません。",
   "history": [
-    {
-      "date": "2026-05-29",
-      "close": 66329.5,
-      "sma25": 61898.33,
-      "sma75": 57604.51
-    },
     {
       "date": "2026-06-01",
       "close": 66934.33,
@@ -853,6 +850,12 @@
       "close": 60012.33,
       "sma25": 59750.89,
       "sma75": 63720.79
+    },
+    {
+      "date": "2026-12-09",
+      "close": 59354.99,
+      "sma25": 59601.82,
+      "sma75": 63612.72
     }
   ]
 }

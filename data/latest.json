@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-16T02:53:32.801Z",
-  "asOfDate": "2026-12-16",
-  "price": 57484.78,
-  "sma25": 59364.62,
-  "sma75": 63218.84,
-  "deviationPct": -3.17,
-  "rsi14": 51.9,
-  "vol25AnnualizedPct": 34.6,
+  "updatedAt": "2026-12-16T17:53:15.117Z",
+  "asOfDate": "2026-12-15",
+  "price": 58198.21,
+  "sma25": 59393.16,
+  "sma75": 63228.35,
+  "deviationPct": -2.01,
+  "rsi14": 55,
+  "vol25AnnualizedPct": 34.1,
   "trend": "down",
   "overheat": "neutral",
   "highVol": true,
@@ -14,23 +14,23 @@
   "nextTrigger": null,
   "macro": {
     "usdjpy": {
-      "value": 161.897,
-      "changePct": 0.08
+      "value": 162.249,
+      "changePct": 0.3
     },
     "sp500": {
-      "value": 6893.46,
-      "changePct": -1.3
+      "value": 6944.92,
+      "changePct": 0.75
     },
     "vix": {
-      "value": 25.4,
-      "changePct": 3.21
+      "value": 24.15,
+      "changePct": -4.92
     }
   },
   "macroAssessment": {
-    "bias": "mixed",
-    "vixStatus": "risk_off"
+    "bias": "supportive_bull",
+    "vixStatus": "caution"
   },
-  "macroNote": "VIX(米国の恐怖指数)が高水準で、市場全体がリスクオフ気味です。値動きが荒くなりやすい点に注意してください。",
+  "macroNote": "テクニカルはベア型優勢ですが、為替・米国株など外部環境は逆風気味です。",
   "conviction": {
     "level": 1,
     "levelLabel": "弱い",
@@ -43,33 +43,33 @@
   },
   "news": [
     {
-      "title": "シカゴ日本株先物概況・15日 日経平均先物は535円安の5万7690円",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tX2ViVjRyMGFmNmsyNnNwMHdfZUhyN2lqM25INTVGRF9zZzlQUG9XaERPb0EzU19SYWpqbzZrdkp4bDBFWXR1MWE1ckd4ejZyeHlYRkxvNW51SXB2cjJNWGtlSVdZMVdCQVd1cg?oc=5",
+      "title": "東証大引け 日経平均続落、165円安 AI・半導体は持ち直す",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DV0pmeVQxemNuMnFHa0tZdWVNRGFwR3YtcGFGWV9ib19RSlJuZEk0QmJlU2dYN3Zxb0h2ZEpoM0txZzd3TEg3ZzBFRHllRDA5TndFU2hhOFJnaFlxeHBZVVp5SzV6VFdFZ1d1Mg?oc=5",
       "source": "日本経済新聞",
-      "publishedAt": "Tue, 15 Dec 2026 22:57:32 GMT"
+      "publishedAt": "Wed, 16 Dec 2026 06:49:08 GMT"
     },
     {
-      "title": "日経平均は一時５万８０００円割れ＝１５日大引け(ウエルスアドバイザー)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaE1PbWFtaDE3aDhDenVTQ3RzTUpKQVZ3endPZzcwME1DQ2h6SXRzZVdMN0NMWXJGcF9KQjhJLWRKUGhwNGl4c3ZiUWJkX1dhT3VULTlMNGNLay1uNFE4cGZkcUplU0lQejkzTVl6aDVjS1dGRVhzS2RUQXNHM2hVUjFXdlVFSnc?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "publishedAt": "Tue, 15 Dec 2026 06:51:48 GMT"
+      "title": "東証後場寄り 日経平均は一時上昇 ソフトバンクGが一段高",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QTXQ3ODFNZDhIWXNBa0FDbHBUYVFNUTlwdkdyTHktZWFqQllTV0xBSndqY1oyc2IxenlaNUhvdzV6UHJmZngxMUtLS0JkODhHVmlHR0RVUS1ISjJpQzRkYUlaWl9vT1pOdy1qNQ?oc=5",
+      "source": "日本経済新聞",
+      "publishedAt": "Wed, 16 Dec 2026 04:05:28 GMT"
     },
     {
-      "title": "１６日前引けの日経平均株価＝７１３円４３銭安の５万７４８４円７８銭と大幅続落(ウエルスアドバイザー)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQa2g4dDFmTHRaZHVrWWFjSzV4R0NjMFNJNDFDdnRQVnZweEZqWEFPaGlieXk2TWRqS2RXSzdjZHJhN3Z5LWFtbTQ3N0xPUUxpNDgzRFhLVTNnYmNScmZYVWhXOGFBckJmYThMQlp3dnlMNTM2WmhZZ0wzR3dNQzJVbDdrUG42Tzg?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "publishedAt": "Wed, 16 Dec 2026 02:37:28 GMT"
+      "title": "【テクニカル】日経平均株価テクニカル分析－底入れ期待を強める動きだが、短期指標の悪化は続く",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DRFpRR2NGazZtRW5Dd3pIMmxKaDY4Z1VmNDVLNGVqWVpCTmY5VktmNHNONkRCX083ODg5R011aWZ2X2tRTUdfVWRmRnNOd1dvbWRKcjl6dVJWM0lOenJWZ3RMNA?oc=5",
+      "source": "外為どっとコム",
+      "publishedAt": "Wed, 16 Dec 2026 15:54:35 GMT"
     },
     {
-      "title": "日経平均、大幅続落も下げ渋る＝１６日前引け(ウエルスアドバイザー)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOVZzRUpiR0xyeFZqMHA1eFJmMVEyaG9PZWllOTRWVV9udnpVcTA5TnVRUHIxNWNaNHVDUGthZTlWUkNmTWtUUGRlQ3BJdGh5MHctcWo5VTgyWlNiSFNNOEVWZmZaSTFKZmFMME1KeEw4T1J4dXBaYVpXUWd3c0szMC1RRUtNalU?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "publishedAt": "Wed, 16 Dec 2026 02:50:50 GMT"
+      "title": "日経平均がプラス転換",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41Q1BGTkJLVDhLeDByY21WZUJlX1NQMzJwaGVuRXBYTjhDR0VMeXdHbDZNMWozbFJpMDFZSTFseU91ZFlJcWtvdkYxcXhidDJ1OHplNjhSUmxMbTFWX25FZw?oc=5",
+      "source": "株探",
+      "publishedAt": "Wed, 16 Dec 2026 03:37:01 GMT"
     },
     {
       "title": "日経平均株価 一時1300円以上値下がり 5万7000円台割り込む場面も 米FRBの利上げ観測強まりなど受けAI・半導体関連に売り",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9UMlJKUFJPOXFxeFFIWVpRT21aNzg0YnFDYU9VVTQtX1U5ODFjYk55QWJpSlVaRWJkVUYwYWw4SE80Q0JqdHFoRDJ4WWxBMkNONDh1NUVIaWIyc0VURTVmVkk2TlhWQnktckxMZ1I4ek5Md9IBd0FVX3lxTFBrWGxsdHRMRHBDZnQ4YkRIbjlqUUVVRnNKczVxUjdNSS0xZGwwazh1Y0pXVzdFZlZzLWxxd1hsM2RCZmVnLUlJUzRKQTNfU1RSc0lGUmRmOEVpX1lIWUdRTDZENTY3WlI1bWVmM2xKNGdzY1h5cFZZ?oc=5",
-      "source": "ｄメニューニュース",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXWklnYmJQZFZ2cmFwbG1qRUVmbGk2YTk0Z1JXMldKZWxFSjJHeVVweDljU2dNTXhwNFR3enF4dkZON3VzNVRrc2RYamdWS0pZcWdpNVllRQ?oc=5",
+      "source": "TBS NEWS DIG",
       "publishedAt": "Wed, 16 Dec 2026 00:28:00 GMT"
     }
   ],
@@ -852,10 +852,10 @@
       "sma75": 63326.08
     },
     {
-      "date": "2026-12-16",
-      "close": 57484.78,
-      "sma25": 59364.62,
-      "sma75": 63218.84
+      "date": "2026-12-15",
+      "close": 58198.21,
+      "sma25": 59393.16,
+      "sma75": 63228.35
     }
   ]
 }

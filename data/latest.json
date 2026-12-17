@@ -1,94 +1,79 @@
 {
-  "updatedAt": "2026-12-16T17:53:15.117Z",
-  "asOfDate": "2026-12-15",
-  "price": 58198.21,
-  "sma25": 59393.16,
-  "sma75": 63228.35,
-  "deviationPct": -2.01,
-  "rsi14": 55,
-  "vol25AnnualizedPct": 34.1,
-  "trend": "down",
+  "updatedAt": "2026-12-17T14:10:58.112Z",
+  "asOfDate": "2026-12-17",
+  "price": 59765.96,
+  "sma25": 59236.8,
+  "sma75": 63037.43,
+  "deviationPct": 0.89,
+  "rsi14": 54.3,
+  "vol25AnnualizedPct": 33.9,
+  "trend": "mixed",
   "overheat": "neutral",
   "highVol": true,
   "crossSignal": null,
-  "nextTrigger": null,
+  "nextTrigger": {
+    "direction": "below",
+    "level": 59236.8,
+    "distancePct": 0.89,
+    "resultingSignal": "bear",
+    "note": "終値が25日線を下抜けるとベア型優勢に転換します"
+  },
   "macro": {
     "usdjpy": {
-      "value": 162.249,
-      "changePct": 0.3
+      "value": 161.432,
+      "changePct": -0.22
     },
     "sp500": {
-      "value": 6944.92,
-      "changePct": 0.75
+      "value": 6974.08,
+      "changePct": 1.17
     },
     "vix": {
-      "value": 24.15,
-      "changePct": -4.92
+      "value": 22.21,
+      "changePct": -6.56
     }
   },
   "macroAssessment": {
-    "bias": "supportive_bull",
+    "bias": "mixed",
     "vixStatus": "caution"
   },
-  "macroNote": "テクニカルはベア型優勢ですが、為替・米国株など外部環境は逆風気味です。",
-  "conviction": {
-    "level": 1,
-    "levelLabel": "弱い",
-    "successRatePct": 37.3,
-    "avgForwardReturnPct": 1.13,
-    "sampleSize": 330,
-    "horizonDays": 10,
-    "lowSample": false,
-    "noEdge": true
-  },
+  "macroNote": null,
+  "conviction": null,
   "news": [
     {
-      "title": "東証大引け 日経平均続落、165円安 AI・半導体は持ち直す",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DV0pmeVQxemNuMnFHa0tZdWVNRGFwR3YtcGFGWV9ib19RSlJuZEk0QmJlU2dYN3Zxb0h2ZEpoM0txZzd3TEg3ZzBFRHllRDA5TndFU2hhOFJnaFlxeHBZVVp5SzV6VFdFZ1d1Mg?oc=5",
+      "title": "東証大引け 日経平均は3日ぶり反発 1732円高 AI半導体が全面高",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EdFJHcjltLUNCclFOdGh2RkUxMDJOTUdkTHBQbW1vM3ZESmE5SU5sckFDNi1hcU5DYlF6RmFOYTZZdkZRdU55Z1gtVVMwRUNCQjVaRjdiN2RucjJOS3VZZ0lBWENyMmEtYjdPQg?oc=5",
       "source": "日本経済新聞",
-      "publishedAt": "Wed, 16 Dec 2026 06:49:08 GMT"
+      "publishedAt": "Thu, 17 Dec 2026 06:48:33 GMT"
     },
     {
-      "title": "東証後場寄り 日経平均は一時上昇 ソフトバンクGが一段高",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QTXQ3ODFNZDhIWXNBa0FDbHBUYVFNUTlwdkdyTHktZWFqQllTV0xBSndqY1oyc2IxenlaNUhvdzV6UHJmZngxMUtLS0JkODhHVmlHR0RVUS1ISjJpQzRkYUlaWl9vT1pOdy1qNQ?oc=5",
+      "title": "東証14時 日経平均は上昇一服 マイクロン決算控え様子見も",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44azBBeU14RGJWaTJaU2FLLXlyUHJFZ3lDOV9HV0RIbUJ6RTgxLXlOcEN0UWprMUNQa1NOYjJkWFQ5cTJOUUE3STYzeHczYnJLc090ZktCTjRBaUhFcG9SLWRTUmJvdUJRVkpnag?oc=5",
       "source": "日本経済新聞",
-      "publishedAt": "Wed, 16 Dec 2026 04:05:28 GMT"
+      "publishedAt": "Thu, 17 Dec 2026 05:14:25 GMT"
     },
     {
-      "title": "【テクニカル】日経平均株価テクニカル分析－底入れ期待を強める動きだが、短期指標の悪化は続く",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DRFpRR2NGazZtRW5Dd3pIMmxKaDY4Z1VmNDVLNGVqWVpCTmY5VktmNHNONkRCX083ODg5R011aWZ2X2tRTUdfVWRmRnNOd1dvbWRKcjl6dVJWM0lOenJWZ3RMNA?oc=5",
-      "source": "外為どっとコム",
-      "publishedAt": "Wed, 16 Dec 2026 15:54:35 GMT"
+      "title": "日経平均の200日線が下向きへ､逆行高の習性を持つ電鉄株",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9HRUt4TlRhRUR4RzFVUG5paGd1Tjc2X2VLS1pzUDVMZnp3MGh0QTlZbzI3bG9acVdNYVBjSEQ0UHFQR1cwSEhPUlk3OHhCVkxITXFpaHdrNA?oc=5",
+      "source": "四季報オンライン",
+      "publishedAt": "Wed, 16 Dec 2026 21:00:00 GMT"
     },
     {
-      "title": "日経平均がプラス転換",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41Q1BGTkJLVDhLeDByY21WZUJlX1NQMzJwaGVuRXBYTjhDR0VMeXdHbDZNMWozbFJpMDFZSTFseU91ZFlJcWtvdkYxcXhidDJ1OHplNjhSUmxMbTFWX25FZw?oc=5",
+      "title": "【↑】日経平均 大引け｜ 大幅反発、AI・半導体関連中心に買い優勢 (12月17日)",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZdUlpZXBzcGRhclRMUTNXeml0M00wb29uUkpmMnEzQzJiNFRRRkE1Q1JNaFhVT3RKLVF1ZGM1a0dVQ28zQUYtNjVtWC1lbmhyNTROS3JrQUoxREt3UHdBRA?oc=5",
       "source": "株探",
-      "publishedAt": "Wed, 16 Dec 2026 03:37:01 GMT"
+      "publishedAt": "Thu, 17 Dec 2026 07:39:28 GMT"
     },
     {
-      "title": "日経平均株価 一時1300円以上値下がり 5万7000円台割り込む場面も 米FRBの利上げ観測強まりなど受けAI・半導体関連に売り",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXWklnYmJQZFZ2cmFwbG1qRUVmbGk2YTk0Z1JXMldKZWxFSjJHeVVweDljU2dNTXhwNFR3enF4dkZON3VzNVRrc2RYamdWS0pZcWdpNVllRQ?oc=5",
-      "source": "TBS NEWS DIG",
-      "publishedAt": "Wed, 16 Dec 2026 00:28:00 GMT"
+      "title": "日経平均は大幅反発、ＡＩ・半導体株に好材料重なる（ロイター）",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIQ3dxQlY5TklRSGhjRy1ScTlWY1lQTEtjeDZWQmsxZUJNSGQwUTFUM3NKQVRHWWd0Y0h3Q0FyYmxEQzhibzhieWEwQ0czWGlYNmNZQVRHSUN0UU93NFlxZGVHOHFwQ0JDQTZTNjd5NlBTc0J5RDBvSlJYd2J1MFU?oc=5",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "Thu, 17 Dec 2026 06:59:20 GMT"
     }
   ],
-  "signal": "bear",
-  "headline": "ベア型優勢",
-  "rationale": "日経平均は下降トレンド(終値<25日線<75日線)で、RSIも売られすぎではありません。",
+  "signal": "wait",
+  "headline": "様子見(トレンド不明瞭)",
+  "rationale": "終値・25日線・75日線の並びが揃っておらず、方向感がはっきりしません。",
   "history": [
-    {
-      "date": "2026-06-05",
-      "close": 66588.12,
-      "sma25": 63410.35,
-      "sma75": 58356.56
-    },
-    {
-      "date": "2026-06-08",
-      "close": 64024.6,
-      "sma25": 63574.64,
-      "sma75": 58450.99
-    },
     {
       "date": "2026-06-09",
       "close": 65416.63,
@@ -856,6 +841,18 @@
       "close": 58198.21,
       "sma25": 59393.16,
       "sma75": 63228.35
+    },
+    {
+      "date": "2026-12-16",
+      "close": 58033.11,
+      "sma25": 59296.1,
+      "sma75": 63124.04
+    },
+    {
+      "date": "2026-12-17",
+      "close": 59765.96,
+      "sma25": 59236.8,
+      "sma75": 63037.43
     }
   ]
 }

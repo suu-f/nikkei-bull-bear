@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-17T14:10:58.112Z",
-  "asOfDate": "2026-12-17",
-  "price": 59765.96,
-  "sma25": 59236.8,
-  "sma75": 63037.43,
-  "deviationPct": 0.89,
-  "rsi14": 54.3,
-  "vol25AnnualizedPct": 33.9,
+  "updatedAt": "2026-12-18T13:44:54.160Z",
+  "asOfDate": "2026-12-18",
+  "price": 60482.35,
+  "sma25": 59223.32,
+  "sma75": 62962.1,
+  "deviationPct": 2.13,
+  "rsi14": 51.8,
+  "vol25AnnualizedPct": 34.1,
   "trend": "mixed",
   "overheat": "neutral",
   "highVol": true,
   "crossSignal": null,
   "nextTrigger": {
     "direction": "below",
-    "level": 59236.8,
-    "distancePct": 0.89,
+    "level": 59223.32,
+    "distancePct": 2.08,
     "resultingSignal": "bear",
     "note": "終値が25日線を下抜けるとベア型優勢に転換します"
   },
   "macro": {
     "usdjpy": {
-      "value": 161.432,
-      "changePct": -0.22
+      "value": 161.598,
+      "changePct": -0.34
     },
     "sp500": {
-      "value": 6974.08,
-      "changePct": 1.17
+      "value": 7196.6,
+      "changePct": 3.19
     },
     "vix": {
-      "value": 22.21,
-      "changePct": -6.56
+      "value": 20.76,
+      "changePct": 1.86
     }
   },
   "macroAssessment": {
@@ -40,46 +40,40 @@
   "conviction": null,
   "news": [
     {
-      "title": "東証大引け 日経平均は3日ぶり反発 1732円高 AI半導体が全面高",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EdFJHcjltLUNCclFOdGh2RkUxMDJOTUdkTHBQbW1vM3ZESmE5SU5sckFDNi1hcU5DYlF6RmFOYTZZdkZRdU55Z1gtVVMwRUNCQjVaRjdiN2RucjJOS3VZZ0lBWENyMmEtYjdPQg?oc=5",
-      "source": "日本経済新聞",
-      "publishedAt": "Thu, 17 Dec 2026 06:48:33 GMT"
-    },
-    {
-      "title": "東証14時 日経平均は上昇一服 マイクロン決算控え様子見も",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44azBBeU14RGJWaTJaU2FLLXlyUHJFZ3lDOV9HV0RIbUJ6RTgxLXlOcEN0UWprMUNQa1NOYjJkWFQ5cTJOUUE3STYzeHczYnJLc090ZktCTjRBaUhFcG9SLWRTUmJvdUJRVkpnag?oc=5",
-      "source": "日本経済新聞",
-      "publishedAt": "Thu, 17 Dec 2026 05:14:25 GMT"
-    },
-    {
-      "title": "日経平均の200日線が下向きへ､逆行高の習性を持つ電鉄株",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9HRUt4TlRhRUR4RzFVUG5paGd1Tjc2X2VLS1pzUDVMZnp3MGh0QTlZbzI3bG9acVdNYVBjSEQ0UHFQR1cwSEhPUlk3OHhCVkxITXFpaHdrNA?oc=5",
-      "source": "四季報オンライン",
-      "publishedAt": "Wed, 16 Dec 2026 21:00:00 GMT"
-    },
-    {
-      "title": "【↑】日経平均 大引け｜ 大幅反発、AI・半導体関連中心に買い優勢 (12月17日)",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZdUlpZXBzcGRhclRMUTNXeml0M00wb29uUkpmMnEzQzJiNFRRRkE1Q1JNaFhVT3RKLVF1ZGM1a0dVQ28zQUYtNjVtWC1lbmhyNTROS3JrQUoxREt3UHdBRA?oc=5",
+      "title": "来週の株式相場に向けて＝日経平均６万円回復、日米利上げは徐々に打ち止め意識か",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xdmpRM0tlMWEwd1RURDgyVF9uWlRkUTZVaTVLT0Jva014RElYQUU0XzJRelZXOFdvTXBJMUhyNUN6ZlhTVUxaSDdockRRMklKRjRmTkFCSU9YOVc3TmFoYg?oc=5",
       "source": "株探",
-      "publishedAt": "Thu, 17 Dec 2026 07:39:28 GMT"
+      "publishedAt": "Fri, 18 Dec 2026 11:31:08 GMT"
     },
     {
-      "title": "日経平均は大幅反発、ＡＩ・半導体株に好材料重なる（ロイター）",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIQ3dxQlY5TklRSGhjRy1ScTlWY1lQTEtjeDZWQmsxZUJNSGQwUTFUM3NKQVRHWWd0Y0h3Q0FyYmxEQzhibzhieWEwQ0czWGlYNmNZQVRHSUN0UU93NFlxZGVHOHFwQ0JDQTZTNjd5NlBTc0J5RDBvSlJYd2J1MFU?oc=5",
+      "title": "日経平均716円高、6万円回復 「売り疲れ」投資家がAI株買い",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Qam5OZ1pTX3BYYkdtM05iZ1R0YXRjeTZtX3MwZGs4dnVGazdGMnpzblFjMm1fSE01clIzMDJoenRHV0RBQmN0UWlXYmFzblRhb3Z0UUhPNkpFbDY4LUo3enZCSzRVci1jU3ZBNw?oc=5",
+      "source": "日本経済新聞",
+      "publishedAt": "Fri, 18 Dec 2026 02:56:38 GMT"
+    },
+    {
+      "title": "来週（12/21～25）の日経平均株価の予想レンジは、5万8000～6万3000円！ クリスマス休暇で売買高が減る中、内需関連株や出遅れ感の強い銘柄などに注目",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02N2Y0eC04MFZGaXhGWkFXQWVpOXZ4ekhLT294Skg3aEpQNVVIMzRVckRxam1EY3N3cFV2cThyNGlkYnhqLWhPX29oNHNjMEE4cEg4?oc=5",
+      "source": "ダイヤモンド・オンライン",
+      "publishedAt": "Fri, 18 Dec 2026 12:45:00 GMT"
+    },
+    {
+      "title": "日経225先物：18日22時＝480円高、6万1000円",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XMDhHVGU2cnpqRThmTE1IMjZUeGJaM1N4V2tUZGFHVGJZSjNZc2hWTmd5Xy05T3l1WTRpWXRtcFZIOHNDUUpPbUUyd0JIYXl1OHc?oc=5",
+      "source": "株探",
+      "publishedAt": "Fri, 18 Dec 2026 13:00:41 GMT"
+    },
+    {
+      "title": "好業績なのに株価急落…日経平均「1年以内に最高値奪回」のカギを握る“真犯人”とは（ビジネス＋IT）",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05NU1IampSMFh3eENOUVZCNjVqaHRNOGd4X293eVp5TTl1MlJtQUtZX2xCVWpZem5yaTZsblhZZUlEUUZkRENPQXVlVFhud1ROajhYeWZsZHF3UGlYSlNKNGxmRF9hYVZRdk04YzUxZ3hOOVpjTEhZTkNacDFkdUE?oc=5",
       "source": "Yahoo!ニュース",
-      "publishedAt": "Thu, 17 Dec 2026 06:59:20 GMT"
+      "publishedAt": "Fri, 18 Dec 2026 04:20:07 GMT"
     }
   ],
   "signal": "wait",
   "headline": "様子見(トレンド不明瞭)",
   "rationale": "終値・25日線・75日線の並びが揃っておらず、方向感がはっきりしません。",
   "history": [
-    {
-      "date": "2026-06-09",
-      "close": 65416.63,
-      "sma25": 63819.91,
-      "sma75": 58565.79
-    },
     {
       "date": "2026-06-10",
       "close": 64179.27,
@@ -853,6 +847,12 @@
       "close": 59765.96,
       "sma25": 59236.8,
       "sma75": 63037.43
+    },
+    {
+      "date": "2026-12-18",
+      "close": 60482.35,
+      "sma25": 59223.32,
+      "sma75": 62962.1
     }
   ]
 }

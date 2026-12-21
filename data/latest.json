@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T13:44:54.160Z",
+  "updatedAt": "2026-12-21T16:47:14.380Z",
   "asOfDate": "2026-12-18",
   "price": 60482.35,
   "sma25": 59223.32,
@@ -20,54 +20,54 @@
   },
   "macro": {
     "usdjpy": {
-      "value": 161.598,
-      "changePct": -0.34
+      "value": 161.631,
+      "changePct": 0.08
     },
     "sp500": {
-      "value": 7196.6,
-      "changePct": 3.19
+      "value": 7328.53,
+      "changePct": 0.37
     },
     "vix": {
-      "value": 20.76,
-      "changePct": 1.86
+      "value": 17.55,
+      "changePct": 0.92
     }
   },
   "macroAssessment": {
-    "bias": "mixed",
-    "vixStatus": "caution"
+    "bias": "supportive_bull",
+    "vixStatus": "calm"
   },
   "macroNote": null,
   "conviction": null,
   "news": [
     {
-      "title": "来週の株式相場に向けて＝日経平均６万円回復、日米利上げは徐々に打ち止め意識か",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xdmpRM0tlMWEwd1RURDgyVF9uWlRkUTZVaTVLT0Jva014RElYQUU0XzJRelZXOFdvTXBJMUhyNUN6ZlhTVUxaSDdockRRMklKRjRmTkFCSU9YOVc3TmFoYg?oc=5",
-      "source": "株探",
-      "publishedAt": "Fri, 18 Dec 2026 11:31:08 GMT"
-    },
-    {
-      "title": "日経平均716円高、6万円回復 「売り疲れ」投資家がAI株買い",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Qam5OZ1pTX3BYYkdtM05iZ1R0YXRjeTZtX3MwZGs4dnVGazdGMnpzblFjMm1fSE01clIzMDJoenRHV0RBQmN0UWlXYmFzblRhb3Z0UUhPNkpFbDY4LUo3enZCSzRVci1jU3ZBNw?oc=5",
+      "title": "日経平均終値956円高、先物主導で上げ 東京エレクトロン失速に不安も",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKdUFDb1hPSXU5TzlPN3BsUzgxeUFLTGtYc2lIZGJkVV9RTHljYU8wRXFtbGNRazl1am1rWk1UMG5HZXdvZHlnQW1qQUcza210QjZ2RXk1Uk5oVEY4YzZqdG1LMG1MeVJfbVk1ZA?oc=5",
       "source": "日本経済新聞",
-      "publishedAt": "Fri, 18 Dec 2026 02:56:38 GMT"
+      "publishedAt": "Mon, 21 Dec 2026 02:55:31 GMT"
     },
     {
-      "title": "来週（12/21～25）の日経平均株価の予想レンジは、5万8000～6万3000円！ クリスマス休暇で売買高が減る中、内需関連株や出遅れ感の強い銘柄などに注目",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02N2Y0eC04MFZGaXhGWkFXQWVpOXZ4ekhLT294Skg3aEpQNVVIMzRVckRxam1EY3N3cFV2cThyNGlkYnhqLWhPX29oNHNjMEE4cEg4?oc=5",
-      "source": "ダイヤモンド・オンライン",
-      "publishedAt": "Fri, 18 Dec 2026 12:45:00 GMT"
-    },
-    {
-      "title": "日経225先物：18日22時＝480円高、6万1000円",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XMDhHVGU2cnpqRThmTE1IMjZUeGJaM1N4V2tUZGFHVGJZSjNZc2hWTmd5Xy05T3l1WTRpWXRtcFZIOHNDUUpPbUUyd0JIYXl1OHc?oc=5",
+      "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月21日記）",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wUl9hMmVTWEFrY3VaX0xtZWVyc2YybjRIaUNrdjdQVDJoY0tzOGtaN085SGhWU0wxdUc0c2RuWHROT25ENi1XOHJYOTVmVHRBTDhLQ3lPV1VUVEd3a1h3cg?oc=5",
       "source": "株探",
-      "publishedAt": "Fri, 18 Dec 2026 13:00:41 GMT"
+      "publishedAt": "Sun, 20 Dec 2026 22:47:34 GMT"
     },
     {
-      "title": "好業績なのに株価急落…日経平均「1年以内に最高値奪回」のカギを握る“真犯人”とは（ビジネス＋IT）",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05NU1IampSMFh3eENOUVZCNjVqaHRNOGd4X293eVp5TTl1MlJtQUtZX2xCVWpZem5yaTZsblhZZUlEUUZkRENPQXVlVFhud1ROajhYeWZsZHF3UGlYSlNKNGxmRF9hYVZRdk04YzUxZ3hOOVpjTEhZTkNacDFkdUE?oc=5",
+      "title": "【テクニカル】日経平均株価テクニカル分析－強い切り返し続く",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE03QnAxejFFWktYZ0pNRWFqMlpSRzUzS3hXd0pUX0dnTHIxNnVCTGZXOTgwWS1CdFNmYWtWSXZ2eUVQd3AtMXROSV9md3dpdzExZENJdU16R0hUV3hkOFd5OFdoYw?oc=5",
+      "source": "外為どっとコム",
+      "publishedAt": "Mon, 21 Dec 2026 15:54:17 GMT"
+    },
+    {
+      "title": "AI・半導体株反発で日経平均6万円回復、足元の反発は中長期の上昇トレンドに繋がる？",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlS3RQWXRESV9ja19VRWMzcTFKUGlKVjUyekdVNGEyUGlkR2o4WnNGMHdMYnQyQVA0aXlPNWMwNTFpQ0ZCTEs1bDVBbGZEX1RaWVdabURaSGJFdw?oc=5",
+      "source": "トウシル",
+      "publishedAt": "Mon, 21 Dec 2026 03:20:00 GMT"
+    },
+    {
+      "title": "日経平均株価の｢2027年1～12月｣の値動きを予測！前半はAI･半導体株の調整が続いて上値が重い展開も、春以降は好調な業績を背景に年末高で“7万円回復”へ！（ダイヤモンド・ザイ）",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yazRIU3BHQVBtMDFWY0FBZHo3cnVycWVDS2ZwNXVRa0RDY1BZTGV3S1RkcUlQX0RFeVNBOU1KZ2hGSzY0QjUyak9SbE15NDFNOWF3ZzFZN0MzTGl5a083ektwczlVQVdiS3Zyek0xSGg4a0lIdFpTTHlwZlRFdkE?oc=5",
       "source": "Yahoo!ニュース",
-      "publishedAt": "Fri, 18 Dec 2026 04:20:07 GMT"
+      "publishedAt": "Mon, 21 Dec 2026 12:20:29 GMT"
     }
   ],
   "signal": "wait",

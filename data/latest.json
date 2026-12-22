@@ -1,91 +1,79 @@
 {
-  "updatedAt": "2026-12-21T16:47:14.380Z",
-  "asOfDate": "2026-12-18",
-  "price": 60482.35,
-  "sma25": 59223.32,
-  "sma75": 62962.1,
-  "deviationPct": 2.13,
-  "rsi14": 51.8,
-  "vol25AnnualizedPct": 34.1,
+  "updatedAt": "2026-12-22T14:54:24.256Z",
+  "asOfDate": "2026-12-22",
+  "price": 61013.6,
+  "sma25": 59289.24,
+  "sma75": 62825.23,
+  "deviationPct": 2.91,
+  "rsi14": 51.5,
+  "vol25AnnualizedPct": 33.6,
   "trend": "mixed",
   "overheat": "neutral",
   "highVol": true,
   "crossSignal": null,
   "nextTrigger": {
     "direction": "below",
-    "level": 59223.32,
-    "distancePct": 2.08,
+    "level": 59289.24,
+    "distancePct": 2.83,
     "resultingSignal": "bear",
     "note": "終値が25日線を下抜けるとベア型優勢に転換します"
   },
   "macro": {
     "usdjpy": {
-      "value": 161.631,
-      "changePct": 0.08
+      "value": 161.622,
+      "changePct": -0.04
     },
     "sp500": {
-      "value": 7328.53,
-      "changePct": 0.37
+      "value": 7304.82,
+      "changePct": -0.6
     },
     "vix": {
-      "value": 17.55,
-      "changePct": 0.92
+      "value": 17.58,
+      "changePct": 3.41
     }
   },
   "macroAssessment": {
-    "bias": "supportive_bull",
+    "bias": "supportive_bear",
     "vixStatus": "calm"
   },
   "macroNote": null,
   "conviction": null,
   "news": [
     {
-      "title": "日経平均終値956円高、先物主導で上げ 東京エレクトロン失速に不安も",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKdUFDb1hPSXU5TzlPN3BsUzgxeUFLTGtYc2lIZGJkVV9RTHljYU8wRXFtbGNRazl1am1rWk1UMG5HZXdvZHlnQW1qQUcza210QjZ2RXk1Uk5oVEY4YzZqdG1LMG1MeVJfbVk1ZA?oc=5",
+      "title": "日経平均終値425円安 売り限定的、底入れサインで年明け上値期待",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GTzlaR0pwRDNFcHJtNHdvU1dhRXVYaXd5MkdoT0tsWWh5LXYyUUVDZGtNOS04aGFtbWlWN0RVOTAwM01iT2c3WDZtamR4LVRKdEZUeWpRR3k1YWFjMS0zQ2wwX2l3Ymx2MzZPUw?oc=5",
       "source": "日本経済新聞",
-      "publishedAt": "Mon, 21 Dec 2026 02:55:31 GMT"
+      "publishedAt": "Tue, 22 Dec 2026 02:59:02 GMT"
     },
     {
-      "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月21日記）",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wUl9hMmVTWEFrY3VaX0xtZWVyc2YybjRIaUNrdjdQVDJoY0tzOGtaN085SGhWU0wxdUc0c2RuWHROT25ENi1XOHJYOTVmVHRBTDhLQ3lPV1VUVEd3a1h3cg?oc=5",
-      "source": "株探",
-      "publishedAt": "Sun, 20 Dec 2026 22:47:34 GMT"
+      "title": "東証後場寄り 日経平均は再び下げる アドテストは下げ幅拡大",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NTkRlVHVXYXVsWVJiaFNoS0NCNXplNUt0YTFfaVV1dDYxeHpkY3NmX1k4SVl1cllQczJicFN0cXdiVWJtWGQxcVdrWUVTRm1LLXBJN1VzU29tTnoxcUdNaUoxcXdaSVVUc0pwag?oc=5",
+      "source": "日本経済新聞",
+      "publishedAt": "Tue, 22 Dec 2026 03:56:13 GMT"
     },
     {
-      "title": "【テクニカル】日経平均株価テクニカル分析－強い切り返し続く",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE03QnAxejFFWktYZ0pNRWFqMlpSRzUzS3hXd0pUX0dnTHIxNnVCTGZXOTgwWS1CdFNmYWtWSXZ2eUVQd3AtMXROSV9md3dpdzExZENJdU16R0hUV3hkOFd5OFdoYw?oc=5",
-      "source": "外為どっとコム",
-      "publishedAt": "Mon, 21 Dec 2026 15:54:17 GMT"
+      "title": "2027年の日経平均、高値予想は７万円維持も安値は５万5000円に切り下げ キオクシアやAI相場の行方に注目 ★★みんなの株価予想",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96aWE0VUZMZ1VFWFJEdnl0d3hBV3ZwREY2aDhTWWJBc2V1dldqcWhtSnJEcll6ay1oM3M0NmpXV0R6NFNDZ2M2Sjk4UlBWUmxtY1c5SFN3?oc=5",
+      "source": "QUICK Money World",
+      "publishedAt": "Tue, 22 Dec 2026 09:00:00 GMT"
     },
     {
-      "title": "AI・半導体株反発で日経平均6万円回復、足元の反発は中長期の上昇トレンドに繋がる？",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlS3RQWXRESV9ja19VRWMzcTFKUGlKVjUyekdVNGEyUGlkR2o4WnNGMHdMYnQyQVA0aXlPNWMwNTFpQ0ZCTEs1bDVBbGZEX1RaWVdabURaSGJFdw?oc=5",
-      "source": "トウシル",
-      "publishedAt": "Mon, 21 Dec 2026 03:20:00 GMT"
-    },
-    {
-      "title": "日経平均株価の｢2027年1～12月｣の値動きを予測！前半はAI･半導体株の調整が続いて上値が重い展開も、春以降は好調な業績を背景に年末高で“7万円回復”へ！（ダイヤモンド・ザイ）",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yazRIU3BHQVBtMDFWY0FBZHo3cnVycWVDS2ZwNXVRa0RDY1BZTGV3S1RkcUlQX0RFeVNBOU1KZ2hGSzY0QjUyak9SbE15NDFNOWF3ZzFZN0MzTGl5a083ektwczlVQVdiS3Zyek0xSGg4a0lIdFpTTHlwZlRFdkE?oc=5",
+      "title": "日経平均「4日ぶり反落」のなか10%超急伸…米製薬大手との創薬契約拡大を発表した〈注目銘柄〉の正体【12月22日の国内株式市場概況】（THE GOLD ONLINE（ゴールドオンライン））",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CNVhhc0ZoTHpGVk5LSkJpNGxPd1NNMXFJVmVlOUotZXpXSHhNSHlsSUVnR2JqZlpZVldwNTZCc1JUSC14UFZDRnBBaGtEYTFIY2lZSkppTWlOTW81SkYtVVgzT01hU2hGLUY0RW1vUjF3X2pjOXh1REc3TnBQLXM?oc=5",
       "source": "Yahoo!ニュース",
-      "publishedAt": "Mon, 21 Dec 2026 12:20:29 GMT"
+      "publishedAt": "Tue, 22 Dec 2026 08:12:16 GMT"
+    },
+    {
+      "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月22日記）",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jNDF5RUppVThDUWs5aVpTTUVIOHQ2amJPeWRWdXRicnRYMGcxa1hPM3NlUWFHVm1uM040NURtcTdRcTZwMlZSODhZX29uVG1tOG9vbzctTGRfd29meVdOUA?oc=5",
+      "source": "株探",
+      "publishedAt": "Tue, 22 Dec 2026 14:30:06 GMT"
     }
   ],
   "signal": "wait",
   "headline": "様子見(トレンド不明瞭)",
   "rationale": "終値・25日線・75日線の並びが揃っておらず、方向感がはっきりしません。",
   "history": [
-    {
-      "date": "2026-06-10",
-      "close": 64179.27,
-      "sma25": 64006.55,
-      "sma75": 58667.3
-    },
-    {
-      "date": "2026-06-11",
-      "close": 64217.27,
-      "sma25": 64061.89,
-      "sma75": 58761.61
-    },
     {
       "date": "2026-06-12",
       "close": 66020.04,
@@ -853,6 +841,18 @@
       "close": 60482.35,
       "sma25": 59223.32,
       "sma75": 62962.1
+    },
+    {
+      "date": "2026-12-21",
+      "close": 61438.76,
+      "sma25": 59235.17,
+      "sma75": 62895.87
+    },
+    {
+      "date": "2026-12-22",
+      "close": 61013.6,
+      "sma25": 59289.24,
+      "sma75": 62825.23
     }
   ]
 }

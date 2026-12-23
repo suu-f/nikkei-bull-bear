@@ -1,55 +1,55 @@
 {
-  "updatedAt": "2026-12-22T14:54:24.256Z",
-  "asOfDate": "2026-12-22",
-  "price": 61013.6,
-  "sma25": 59289.24,
-  "sma75": 62825.23,
-  "deviationPct": 2.91,
-  "rsi14": 51.5,
-  "vol25AnnualizedPct": 33.6,
+  "updatedAt": "2026-12-23T14:46:14.031Z",
+  "asOfDate": "2026-12-23",
+  "price": 60196.63,
+  "sma25": 59256.56,
+  "sma75": 62814.34,
+  "deviationPct": 1.59,
+  "rsi14": 48.3,
+  "vol25AnnualizedPct": 34.2,
   "trend": "mixed",
   "overheat": "neutral",
   "highVol": true,
   "crossSignal": null,
   "nextTrigger": {
     "direction": "below",
-    "level": 59289.24,
-    "distancePct": 2.83,
+    "level": 59256.56,
+    "distancePct": 1.56,
     "resultingSignal": "bear",
     "note": "終値が25日線を下抜けるとベア型優勢に転換します"
   },
   "macro": {
     "usdjpy": {
-      "value": 161.622,
-      "changePct": -0.04
+      "value": 161.864,
+      "changePct": 0.11
     },
     "sp500": {
-      "value": 7304.82,
-      "changePct": -0.6
+      "value": 7337.36,
+      "changePct": -0.16
     },
     "vix": {
-      "value": 17.58,
-      "changePct": 3.41
+      "value": 17.36,
+      "changePct": 2.12
     }
   },
   "macroAssessment": {
-    "bias": "supportive_bear",
+    "bias": "mixed",
     "vixStatus": "calm"
   },
   "macroNote": null,
   "conviction": null,
   "news": [
     {
-      "title": "日経平均終値425円安 売り限定的、底入れサインで年明け上値期待",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GTzlaR0pwRDNFcHJtNHdvU1dhRXVYaXd5MkdoT0tsWWh5LXYyUUVDZGtNOS04aGFtbWlWN0RVOTAwM01iT2c3WDZtamR4LVRKdEZUeWpRR3k1YWFjMS0zQ2wwX2l3Ymx2MzZPUw?oc=5",
+      "title": "東証10時 日経平均は下げ渋り 押し目買い、キオクシアが高い",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KSElqd2Z6SGNGSUZWRXVIb05FQnFWUkZUeHZvT1FudWdsMlBCYkxuS2RzdkFaV0oyaDNSQk96aW1CYW5wbXk4dFBya0hyZGpDU1NFemp1VXhiV2oxaXYwODhVeEcwR1QzUG1zeA?oc=5",
       "source": "日本経済新聞",
-      "publishedAt": "Tue, 22 Dec 2026 02:59:02 GMT"
+      "publishedAt": "Wed, 23 Dec 2026 01:11:19 GMT"
     },
     {
-      "title": "東証後場寄り 日経平均は再び下げる アドテストは下げ幅拡大",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NTkRlVHVXYXVsWVJiaFNoS0NCNXplNUt0YTFfaVV1dDYxeHpkY3NmX1k4SVl1cllQczJicFN0cXdiVWJtWGQxcVdrWUVTRm1LLXBJN1VzU29tTnoxcUdNaUoxcXdaSVVUc0pwag?oc=5",
-      "source": "日本経済新聞",
-      "publishedAt": "Tue, 22 Dec 2026 03:56:13 GMT"
+      "title": "（まとめ）日経平均は816円安の60,196円で続落　米国での半導体輸出規制法案可決の影響で関連株を中心に売りが優勢",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RTUZ1QWdhczBaTWlTTnNWNGRYYkxQVnNxY2xNVFBuRDRrLW1QanJwejdxdGZrS1JVUDZJQ1R2NkRZV3lTWmNWRVRYZHJwaHNJbng2NNIBV0FVX3lxTFBNbDZPTEV3aWZfZFJQZGItTDR3b1UySHBGSFQyenZBXzV5TkZNNVFrN0RacEhDd0lmVm9ZZFBPUzZETWxWck1MaE1jOWVHWGlVdnBQdFQyQQ?oc=5",
+      "source": "マネクリ",
+      "publishedAt": "Wed, 23 Dec 2026 07:27:00 GMT"
     },
     {
       "title": "2027年の日経平均、高値予想は７万円維持も安値は５万5000円に切り下げ キオクシアやAI相場の行方に注目 ★★みんなの株価予想",
@@ -58,16 +58,16 @@
       "publishedAt": "Tue, 22 Dec 2026 09:00:00 GMT"
     },
     {
-      "title": "日経平均「4日ぶり反落」のなか10%超急伸…米製薬大手との創薬契約拡大を発表した〈注目銘柄〉の正体【12月22日の国内株式市場概況】（THE GOLD ONLINE（ゴールドオンライン））",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CNVhhc0ZoTHpGVk5LSkJpNGxPd1NNMXFJVmVlOUotZXpXSHhNSHlsSUVnR2JqZlpZVldwNTZCc1JUSC14UFZDRnBBaGtEYTFIY2lZSkppTWlOTW81SkYtVVgzT01hU2hGLUY0RW1vUjF3X2pjOXh1REc3TnBQLXM?oc=5",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "Tue, 22 Dec 2026 08:12:16 GMT"
+      "title": "【↑】日経平均 大引け｜ 大幅続落、AI・半導体関連を中心に売り優勢 (12月23日)",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE40RGpfVXBmUDR4ZHMzVFZ4eWgwSVRmMGhHaHg2TU1zb0Nib0F4dW9yTHJobnZENjd1eTItWW5SZjZNd2RxVXBheVlOVzVnU193dEdJM21CbWg0eXRoT0Ntag?oc=5",
+      "source": "株探",
+      "publishedAt": "Wed, 23 Dec 2026 08:13:43 GMT"
     },
     {
-      "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月22日記）",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jNDF5RUppVThDUWs5aVpTTUVIOHQ2amJPeWRWdXRicnRYMGcxa1hPM3NlUWFHVm1uM040NURtcTdRcTZwMlZSODhZX29uVG1tOG9vbzctTGRfd29meVdOUA?oc=5",
-      "source": "株探",
-      "publishedAt": "Tue, 22 Dec 2026 14:30:06 GMT"
+      "title": "米ハイテク安が波及、日経平均-1.10%【今日の市場はどう動いた？】",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91ZW41Wjd3NkQ2Mm9BaWxGS0Vza1Nzcm5mdXBtRHZWUnlnZ09McUxueGVuRmtKbmFhY3hOTDB1V2JfSlhCSDBhb0xzSFJnckpkTVFQTDZGVEJ0UGZoZnJ0ZmhCUVA?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "publishedAt": "Wed, 23 Dec 2026 03:10:10 GMT"
     }
   ],
   "signal": "wait",
@@ -849,10 +849,10 @@
       "sma75": 62895.87
     },
     {
-      "date": "2026-12-22",
-      "close": 61013.6,
-      "sma25": 59289.24,
-      "sma75": 62825.23
+      "date": "2026-12-23",
+      "close": 60196.63,
+      "sma25": 59256.56,
+      "sma75": 62814.34
     }
   ]
 }
